@@ -1,0 +1,67 @@
+{
+    "config": {
+        "condition_type": [
+            "dynamics",
+            "rhythm",
+            "melody_mono"
+        ],
+        "output_dir": "../p2/muscontrollite_outputs",
+        "GPU_id": "1",
+        "apadapter": true,
+        "ap_scale": 1.0,
+        "guidance_scale_text": 7.0,
+        "guidance_scale_con": 1.5,
+        "guidance_scale_audio": 1.0,
+        "denoise_step": 50,
+        "sigma_min": 0.3,
+        "sigma_max": 500,
+        "weight_dtype": "fp16",
+        "negative_text_prompt": "",
+        "audio_mask_start_seconds": 14,
+        "audio_mask_end_seconds": 47,
+        "musical_attribute_mask_start_seconds": 0,
+        "musical_attribute_mask_end_seconds": 0,
+        "no_text": false,
+        "show_result_and_plt": true,
+        "audio_files": [
+            "../Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav",
+            "../Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav",
+            "../Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav",
+            "../Deep_MIR_hw2/target_music_list_60s/Hedwig\u2019s theme x dizi \uff5cfrom Harry Potter \uff5c\u7af9\u7b1b\u4e5f\u80fd\u65bd\u9b54\u6cd5\uff01Bamboo flute_60s.mp3",
+            "../Deep_MIR_hw2/target_music_list_60s/Mussorgsky\uff1a Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3",
+            "../Deep_MIR_hw2/target_music_list_60s/Spirited Away OST\u300cAlways With Me \u29f8 Itsumo Nando Demo\u300dRu's Piano Cover [Sheet Music]_60s.mp3",
+            "../Deep_MIR_hw2/target_music_list_60s/\u3010\u697d\u8b5c\u3042\u308a\u3011IRIS OUT\u29f8\u7c73\u6d25\u7384\u5e2b\uff08\u30d4\u30a2\u30ce\u30bd\u30ed\u4e0a\u7d1a\uff09\u5287\u5834\u7248\u300e\u30c1\u30a7\u30f3\u30bd\u30fc\u30de\u30f3 \u30ec\u30bc\u7bc7\u300f\u4e3b\u984c\u6b4c\u3010\u30d4\u30a2\u30ce\u30a2\u30ec\u30f3\u30b8\u697d\u8b5c\u3011.mp3",
+            "../Deep_MIR_hw2/target_music_list_60s/\u3010\u83ca\u82b1\u53f0-\u5468\u6770\u502b\uff08D\u8abf\uff09\u3011\u9644\u4f34\u594f\u29f8\u92fc\u7434\u4f34\u594f(\u7af9\u7b1bBamboo flute\u3001Roland Aerophone AE-10) \u6f14\u594f\uff1a\u8607\u4fca\u742a(PSR-S970)audio-technica AT-2035_60s.mp3",
+            "../Deep_MIR_hw2/target_music_list_60s/\u7af9\u7b1b\uff5c\u8fd9\u4e16\u754c\u90a3\u4e48\u591a\u4eba_cover \u83ab\u6587\u851a_60s.mp3"
+        ],
+        "text": [
+            "A steady, mid-tempo drum beat in 4/4 time dominates the audio. The percussion is crisp and clear, featuring a simple kick-snare pattern with occasional hi-hat accents. The arrangement is sparse, focusing solely on the rhythmic groove. The overall feel is energetic and driving, suitable for background music or a rhythmic loop.",
+            "A steady, mid-tempo drum beat in 4/4 time dominates the audio. The percussion is crisp and clear, featuring a simple kick-snare pattern with occasional hi-hat accents. The style is raw and unadorned, focusing solely on the rhythmic foundation. The tempo is moderate, around 90 BPM, and the overall volume is balanced, neither too loud nor too soft. The arrangement is sparse, with no other instruments present, creating a clean, focused sound. The mood is neutral and unobtrusive, making it suitable for background music or as a simple rhythmic loop.",
+            "A steady, mid-tempo drum groove in 4/4 time dominates the audio. The beat is anchored by a simple kick-snare pattern with occasional hi-hat accents and a light ride cymbal wash. The snare lands on the backbeats, while the kick outlines the root notes of a repeating A minor chord progression. The arrangement is sparse, featuring only the drums and a single sustained chord. The overall feel is laid-back and rhythmic, suitable for background music or a relaxed listening experience.",
+            "A gentle, solo flute melody floats above a soft, sustained string pad. The piece is in A minor, played at a moderate tempo of 120 bpm, and features a 4/4 time signature. The arrangement is sparse, allowing the flute to carry the tune with a delicate, almost melancholic tone. The overall feeling is serene and introspective, with a touch of wistfulness.",
+            "A solo piano performance of a classical piece in F major. The tempo is moderate, around 90 BPM, and the dynamics are mostly soft and intimate, with occasional swells for emphasis. The arrangement is sparse, featuring a single melodic line and accompanying chords. The mood is reflective and elegant, with a gentle, flowing rhythm that evokes a sense of calm and contemplation.",
+            "A gentle, solo piano piece in F major plays throughout the track. The tempo is a relaxed 113 bpm, and the dynamics are soft and intimate. The melody is simple and flowing, with a classical style that feels both elegant and nostalgic. The arrangement is sparse, allowing the piano to carry the entire piece with no other instruments. The overall feeling is one of quiet reflection and peacefulness.",
+            "A lively, upbeat piano-driven piece in G# minor at 130 BPM. The solo instrument plays a bright, rhythmic melody with frequent chord changes, creating a cheerful and energetic atmosphere.",
+            "A gentle, melancholic piano melody floats over a soft, sustained string pad. The piece is slow, flowing at roughly 75 BPM, and is played in a quiet, intimate arrangement. The mood is wistful and reflective, with a delicate, almost ethereal quality that evokes a sense of quiet contemplation.",
+            "Gentle, meditative instrumental piece in C major. A delicate flute carries the main melody, supported by soft piano chords. The tempo is slow and steady, creating a tranquil and reflective atmosphere. The arrangement is sparse, allowing the flute to shine. The overall feeling is peaceful and calming, perfect for relaxation or quiet contemplation."
+        ],
+        "transformer_ckpt_musical": "./checkpoints/woSDD-all/model_3.safetensors",
+        "extractor_ckpt_musical": {
+            "dynamics": "./checkpoints/woSDD-all/model_1.safetensors",
+            "melody": "./checkpoints/woSDD-all/model.safetensors",
+            "rhythm": "./checkpoints/woSDD-all/model_2.safetensors"
+        },
+        "audio_transformer_ckpt": "./checkpoints/70000_Audio/model.safetensors",
+        "transformer_ckpt_melody_stero": "./checkpoints/70000_Melody_stereo/model_1.safetensors",
+        "extractor_ckpt_melody_stero": {
+            "melody": "./checkpoints/70000_Melody_stereo/model.safetensors"
+        },
+        "transformer_ckpt_melody_mono": "./checkpoints/40000_Melody_mono/model_1.safetensors",
+        "extractor_ckpt_melody_mono": {
+            "melody": "./checkpoints/40000_Melody_mono/model.safetensors"
+        }
+    },
+    "score_dynamics": 0.9545693037622596,
+    "score_rhythm": 0.855907572207435,
+    "score_melody": 0.618237791068256
+}

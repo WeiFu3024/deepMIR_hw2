@@ -1,0 +1,704 @@
+{
+    "Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav": {
+        "method": [
+            "stable_audio_similarity",
+            "clap",
+            "muq_large",
+            "music2latent"
+        ],
+        "retrieved_audio": {
+            "stable_audio_similarity": "Deep_MIR_hw2/reference_music_list_60s/186_reggae_78_fill_4-4.wav",
+            "clap": "Deep_MIR_hw2/reference_music_list_60s/79_latin-reggaeton_90_beat_4-4.wav",
+            "muq_large": "Deep_MIR_hw2/reference_music_list_60s/28_latin-samba_116_beat_4-4.wav",
+            "music2latent": "Deep_MIR_hw2/reference_music_list_60s/6_jazz-funk_116_fill_4-4.wav"
+        },
+        "metrics": {
+            "stable_audio_similarity": [
+                0.7431799173355103,
+                0.6852121949195862,
+                0.6635638475418091,
+                0.8994140625
+            ],
+            "clap": [
+                0.6241529583930969,
+                0.8172587156295776,
+                0.7940597534179688,
+                0.88623046875
+            ],
+            "muq_large": [
+                0.4112094044685364,
+                0.7474753856658936,
+                0.7958368062973022,
+                0.77587890625
+            ],
+            "music2latent": [
+                0.5098572969436646,
+                0.6641310453414917,
+                0.4499560594558716,
+                0.92626953125
+            ]
+        },
+        "target_audio_quality": {
+            "CE": 6.1743483543396,
+            "CU": 7.6490020751953125,
+            "PC": 2.8268797397613525,
+            "PQ": 7.341175556182861
+        },
+        "retrieved_audio_quality": {
+            "stable_audio_similarity": {
+                "CE": 4.709292411804199,
+                "CU": 7.242579936981201,
+                "PC": 2.236042022705078,
+                "PQ": 7.2861833572387695
+            },
+            "clap": {
+                "CE": 6.478847026824951,
+                "CU": 8.002083778381348,
+                "PC": 2.9960129261016846,
+                "PQ": 7.7038655281066895
+            },
+            "muq_large": {
+                "CE": 6.421772480010986,
+                "CU": 7.955963134765625,
+                "PC": 4.150886535644531,
+                "PQ": 7.6562676429748535
+            },
+            "music2latent": {
+                "CE": 5.399023056030273,
+                "CU": 7.5475616455078125,
+                "PC": 2.5247583389282227,
+                "PQ": 7.813899993896484
+            }
+        },
+        "melody_accuracy": {
+            "stable_audio_similarity": 0.09792843691148775,
+            "clap": 0.13806114551083593,
+            "muq_large": 0.14241486068111456,
+            "music2latent": 0.17391304347826086
+        }
+    },
+    "Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav": {
+        "method": [
+            "stable_audio_similarity",
+            "clap",
+            "muq_large",
+            "music2latent"
+        ],
+        "retrieved_audio": {
+            "stable_audio_similarity": "Deep_MIR_hw2/reference_music_list_60s/2_funk_80_beat_4-4.wav",
+            "clap": "Deep_MIR_hw2/reference_music_list_60s/77_jazz-mediumfast_180_beat_4-4.wav",
+            "muq_large": "Deep_MIR_hw2/reference_music_list_60s/77_jazz-mediumfast_180_beat_4-4.wav",
+            "music2latent": "Deep_MIR_hw2/reference_music_list_60s/185_reggae_78_fill_4-4.wav"
+        },
+        "metrics": {
+            "stable_audio_similarity": [
+                0.6630858182907104,
+                0.8214641213417053,
+                0.8430292010307312,
+                0.921875
+            ],
+            "clap": [
+                0.5966280698776245,
+                0.9071959257125854,
+                0.8471540808677673,
+                0.822265625
+            ],
+            "muq_large": [
+                0.5966280698776245,
+                0.9071959257125854,
+                0.8471540808677673,
+                0.822265625
+            ],
+            "music2latent": [
+                0.6301380395889282,
+                0.6428683996200562,
+                0.6234467029571533,
+                0.94677734375
+            ]
+        },
+        "target_audio_quality": {
+            "CE": 5.637472152709961,
+            "CU": 7.676124572753906,
+            "PC": 3.0687267780303955,
+            "PQ": 7.500888824462891
+        },
+        "retrieved_audio_quality": {
+            "stable_audio_similarity": {
+                "CE": 6.813462734222412,
+                "CU": 8.01988697052002,
+                "PC": 3.150233268737793,
+                "PQ": 7.8062286376953125
+            },
+            "clap": {
+                "CE": 6.286691188812256,
+                "CU": 7.7539801597595215,
+                "PC": 3.6135127544403076,
+                "PQ": 7.612274169921875
+            },
+            "muq_large": {
+                "CE": 6.286691188812256,
+                "CU": 7.7539801597595215,
+                "PC": 3.6135127544403076,
+                "PQ": 7.612274169921875
+            },
+            "music2latent": {
+                "CE": 4.1300225257873535,
+                "CU": 7.1218438148498535,
+                "PC": 1.904512882232666,
+                "PQ": 7.5695295333862305
+            }
+        },
+        "melody_accuracy": {
+            "stable_audio_similarity": 0.12529024767801858,
+            "clap": 0.09220201238390092,
+            "muq_large": 0.09220201238390092,
+            "music2latent": 0.08128544423440454
+        }
+    },
+    "Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav": {
+        "method": [
+            "stable_audio_similarity",
+            "clap",
+            "muq_large",
+            "music2latent"
+        ],
+        "retrieved_audio": {
+            "stable_audio_similarity": "Deep_MIR_hw2/reference_music_list_60s/3_funk_80_beat_4-4.wav",
+            "clap": "Deep_MIR_hw2/reference_music_list_60s/239_funk-purdieshuffle_130_beat_4-4.wav",
+            "muq_large": "Deep_MIR_hw2/reference_music_list_60s/239_funk-purdieshuffle_130_beat_4-4.wav",
+            "music2latent": "Deep_MIR_hw2/reference_music_list_60s/3_funk_80_beat_4-4.wav"
+        },
+        "metrics": {
+            "stable_audio_similarity": [
+                0.907859206199646,
+                0.9463478326797485,
+                0.9245374202728271,
+                0.9677734375
+            ],
+            "clap": [
+                0.8837646245956421,
+                0.9726431965827942,
+                0.9252610206604004,
+                0.9453125
+            ],
+            "muq_large": [
+                0.8837646245956421,
+                0.9726431965827942,
+                0.9252610206604004,
+                0.9453125
+            ],
+            "music2latent": [
+                0.907859206199646,
+                0.9463478326797485,
+                0.9245374202728271,
+                0.9677734375
+            ]
+        },
+        "target_audio_quality": {
+            "CE": 6.869649887084961,
+            "CU": 8.041102409362793,
+            "PC": 3.232640027999878,
+            "PQ": 7.758322238922119
+        },
+        "retrieved_audio_quality": {
+            "stable_audio_similarity": {
+                "CE": 7.133955478668213,
+                "CU": 8.12946605682373,
+                "PC": 3.214021682739258,
+                "PQ": 7.938985347747803
+            },
+            "clap": {
+                "CE": 6.91003942489624,
+                "CU": 8.025115013122559,
+                "PC": 3.3086979389190674,
+                "PQ": 7.793388366699219
+            },
+            "muq_large": {
+                "CE": 6.91003942489624,
+                "CU": 8.025115013122559,
+                "PC": 3.3086979389190674,
+                "PQ": 7.793388366699219
+            },
+            "music2latent": {
+                "CE": 7.133955478668213,
+                "CU": 8.12946605682373,
+                "PC": 3.214021682739258,
+                "PQ": 7.938985347747803
+            }
+        },
+        "melody_accuracy": {
+            "stable_audio_similarity": 0.13506191950464397,
+            "clap": 0.15334752321981424,
+            "muq_large": 0.15334752321981424,
+            "music2latent": 0.13506191950464397
+        }
+    },
+    "Deep_MIR_hw2/target_music_list_60s/Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3": {
+        "method": [
+            "stable_audio_similarity",
+            "clap",
+            "muq_large",
+            "music2latent"
+        ],
+        "retrieved_audio": {
+            "stable_audio_similarity": "Deep_MIR_hw2/reference_music_list_60s/山樂I  繆儀琳、小巨人團演奏  陳志昇指揮.mp3",
+            "clap": "Deep_MIR_hw2/reference_music_list_60s/黃土情.mp3",
+            "muq_large": "Deep_MIR_hw2/reference_music_list_60s/黃土情.mp3",
+            "music2latent": "Deep_MIR_hw2/reference_music_list_60s/鄉歌.mp3"
+        },
+        "metrics": {
+            "stable_audio_similarity": [
+                0.6614128351211548,
+                0.4195404350757599,
+                0.6623486280441284,
+                0.677734375
+            ],
+            "clap": [
+                0.4946291148662567,
+                0.7741943001747131,
+                0.811679482460022,
+                0.708984375
+            ],
+            "muq_large": [
+                0.4946291148662567,
+                0.7741943001747131,
+                0.811679482460022,
+                0.708984375
+            ],
+            "music2latent": [
+                0.3270593583583832,
+                0.7052498459815979,
+                0.7882442474365234,
+                0.822265625
+            ]
+        },
+        "target_audio_quality": {
+            "CE": 7.226799488067627,
+            "CU": 7.576928615570068,
+            "PC": 3.465707540512085,
+            "PQ": 7.573450565338135
+        },
+        "retrieved_audio_quality": {
+            "stable_audio_similarity": {
+                "CE": 4.277968883514404,
+                "CU": 6.499449253082275,
+                "PC": 2.6635398864746094,
+                "PQ": 6.823047637939453
+            },
+            "clap": {
+                "CE": 6.148910999298096,
+                "CU": 7.20006799697876,
+                "PC": 3.3667163848876953,
+                "PQ": 7.312995910644531
+            },
+            "muq_large": {
+                "CE": 6.148910999298096,
+                "CU": 7.20006799697876,
+                "PC": 3.3667163848876953,
+                "PQ": 7.312995910644531
+            },
+            "music2latent": {
+                "CE": 7.30169153213501,
+                "CU": 6.793083667755127,
+                "PC": 4.044675350189209,
+                "PQ": 6.989253520965576
+            }
+        },
+        "melody_accuracy": {
+            "stable_audio_similarity": 0.12103328173374613,
+            "clap": 0.18856424148606812,
+            "muq_large": 0.18856424148606812,
+            "music2latent": 0.14696207430340558
+        }
+    },
+    "Deep_MIR_hw2/target_music_list_60s/Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3": {
+        "method": [
+            "stable_audio_similarity",
+            "clap",
+            "muq_large",
+            "music2latent"
+        ],
+        "retrieved_audio": {
+            "stable_audio_similarity": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.wav",
+            "clap": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.wav",
+            "muq_large": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.wav",
+            "music2latent": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.wav"
+        },
+        "metrics": {
+            "stable_audio_similarity": [
+                0.7995129227638245,
+                0.837367832660675,
+                0.9022518396377563,
+                0.9560546875
+            ],
+            "clap": [
+                0.7995129227638245,
+                0.837367832660675,
+                0.9022518396377563,
+                0.9560546875
+            ],
+            "muq_large": [
+                0.7995129227638245,
+                0.837367832660675,
+                0.9022518396377563,
+                0.9560546875
+            ],
+            "music2latent": [
+                0.7995129227638245,
+                0.837367832660675,
+                0.9022518396377563,
+                0.9560546875
+            ]
+        },
+        "target_audio_quality": {
+            "CE": 7.385587692260742,
+            "CU": 7.908697605133057,
+            "PC": 2.8348617553710938,
+            "PQ": 7.710649013519287
+        },
+        "retrieved_audio_quality": {
+            "stable_audio_similarity": {
+                "CE": 7.3370819091796875,
+                "CU": 7.7810187339782715,
+                "PC": 2.7810122966766357,
+                "PQ": 7.553155422210693
+            },
+            "clap": {
+                "CE": 7.3370819091796875,
+                "CU": 7.7810187339782715,
+                "PC": 2.7810122966766357,
+                "PQ": 7.553155422210693
+            },
+            "muq_large": {
+                "CE": 7.3370819091796875,
+                "CU": 7.7810187339782715,
+                "PC": 2.7810122966766357,
+                "PQ": 7.553155422210693
+            },
+            "music2latent": {
+                "CE": 7.3370819091796875,
+                "CU": 7.7810187339782715,
+                "PC": 2.7810122966766357,
+                "PQ": 7.553155422210693
+            }
+        },
+        "melody_accuracy": {
+            "stable_audio_similarity": 0.3306888544891641,
+            "clap": 0.3306888544891641,
+            "muq_large": 0.3306888544891641,
+            "music2latent": 0.3306888544891641
+        }
+    },
+    "Deep_MIR_hw2/target_music_list_60s/Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3": {
+        "method": [
+            "stable_audio_similarity",
+            "clap",
+            "muq_large",
+            "music2latent"
+        ],
+        "retrieved_audio": {
+            "stable_audio_similarity": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_08_Track08_wav.wav",
+            "clap": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.wav",
+            "muq_large": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.wav",
+            "music2latent": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_08_Track08_wav.wav"
+        },
+        "metrics": {
+            "stable_audio_similarity": [
+                0.7337351441383362,
+                0.6995082497596741,
+                0.7219195365905762,
+                0.92529296875
+            ],
+            "clap": [
+                0.666865885257721,
+                0.7625164985656738,
+                0.8135730028152466,
+                0.896484375
+            ],
+            "muq_large": [
+                0.666865885257721,
+                0.7625164985656738,
+                0.8135730028152466,
+                0.896484375
+            ],
+            "music2latent": [
+                0.7337351441383362,
+                0.6995082497596741,
+                0.7219195365905762,
+                0.92529296875
+            ]
+        },
+        "target_audio_quality": {
+            "CE": 7.8315253257751465,
+            "CU": 8.126222610473633,
+            "PC": 3.220463514328003,
+            "PQ": 7.990759372711182
+        },
+        "retrieved_audio_quality": {
+            "stable_audio_similarity": {
+                "CE": 7.441507816314697,
+                "CU": 7.7525954246521,
+                "PC": 3.4924252033233643,
+                "PQ": 7.489389896392822
+            },
+            "clap": {
+                "CE": 7.3370819091796875,
+                "CU": 7.7810187339782715,
+                "PC": 2.7810122966766357,
+                "PQ": 7.553155422210693
+            },
+            "muq_large": {
+                "CE": 7.3370819091796875,
+                "CU": 7.7810187339782715,
+                "PC": 2.7810122966766357,
+                "PQ": 7.553155422210693
+            },
+            "music2latent": {
+                "CE": 7.441507816314697,
+                "CU": 7.7525954246521,
+                "PC": 3.4924252033233643,
+                "PQ": 7.489389896392822
+            }
+        },
+        "melody_accuracy": {
+            "stable_audio_similarity": 0.2610294117647059,
+            "clap": 0.24613003095975233,
+            "muq_large": 0.24613003095975233,
+            "music2latent": 0.2610294117647059
+        }
+    },
+    "Deep_MIR_hw2/target_music_list_60s/【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3": {
+        "method": [
+            "stable_audio_similarity",
+            "clap",
+            "muq_large",
+            "music2latent"
+        ],
+        "retrieved_audio": {
+            "stable_audio_similarity": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_05_R1_2004_01_ORIG_MID--AUDIO_05_R1_2004_02_Track02_wav.wav",
+            "clap": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_19_R1_2004_01-02_ORIG_MID--AUDIO_19_R1_2004_03_Track03_wav.wav",
+            "muq_large": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_19_R1_2004_01-02_ORIG_MID--AUDIO_19_R1_2004_01_Track01_wav.wav",
+            "music2latent": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_05_R1_2004_01_ORIG_MID--AUDIO_05_R1_2004_02_Track02_wav.wav"
+        },
+        "metrics": {
+            "stable_audio_similarity": [
+                0.6528058648109436,
+                0.5972163081169128,
+                0.665371298789978,
+                0.8203125
+            ],
+            "clap": [
+                0.30707404017448425,
+                0.7973264455795288,
+                0.7074368596076965,
+                0.71435546875
+            ],
+            "muq_large": [
+                0.25555869936943054,
+                0.6435907483100891,
+                0.7560328245162964,
+                0.67236328125
+            ],
+            "music2latent": [
+                0.6528058648109436,
+                0.5972163081169128,
+                0.665371298789978,
+                0.8203125
+            ]
+        },
+        "target_audio_quality": {
+            "CE": 7.626180648803711,
+            "CU": 7.9777350425720215,
+            "PC": 3.857760190963745,
+            "PQ": 7.953094482421875
+        },
+        "retrieved_audio_quality": {
+            "stable_audio_similarity": {
+                "CE": 7.289785861968994,
+                "CU": 7.553599834442139,
+                "PC": 3.431657075881958,
+                "PQ": 7.407212734222412
+            },
+            "clap": {
+                "CE": 7.359228610992432,
+                "CU": 7.699892044067383,
+                "PC": 2.9447362422943115,
+                "PQ": 7.588551998138428
+            },
+            "muq_large": {
+                "CE": 6.942039489746094,
+                "CU": 7.208791255950928,
+                "PC": 3.2992184162139893,
+                "PQ": 7.018354892730713
+            },
+            "music2latent": {
+                "CE": 7.289785861968994,
+                "CU": 7.553599834442139,
+                "PC": 3.431657075881958,
+                "PQ": 7.407212734222412
+            }
+        },
+        "melody_accuracy": {
+            "stable_audio_similarity": 0.2727360681114551,
+            "clap": 0.2139125386996904,
+            "muq_large": 0.20955882352941177,
+            "music2latent": 0.2727360681114551
+        }
+    },
+    "Deep_MIR_hw2/target_music_list_60s/【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3": {
+        "method": [
+            "stable_audio_similarity",
+            "clap",
+            "muq_large",
+            "music2latent"
+        ],
+        "retrieved_audio": {
+            "stable_audio_similarity": "Deep_MIR_hw2/reference_music_list_60s/元若藍-愛X無限大-03.綠柚子.mp3",
+            "clap": "Deep_MIR_hw2/reference_music_list_60s/山樂III  繆儀琳、小巨人團演奏  陳志昇指揮.mp3",
+            "muq_large": "Deep_MIR_hw2/reference_music_list_60s/04 聽泉.mp3",
+            "music2latent": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_05_Track05_wav.wav"
+        },
+        "metrics": {
+            "stable_audio_similarity": [
+                0.5816148519515991,
+                0.7079368233680725,
+                0.762367844581604,
+                0.4111328125
+            ],
+            "clap": [
+                0.14124920964241028,
+                0.7812459468841553,
+                0.6782900094985962,
+                0.6728515625
+            ],
+            "muq_large": [
+                0.2342439740896225,
+                0.4846358299255371,
+                0.762715220451355,
+                0.385498046875
+            ],
+            "music2latent": [
+                0.5343357920646667,
+                0.543701171875,
+                0.6319575309753418,
+                0.822265625
+            ]
+        },
+        "target_audio_quality": {
+            "CE": 7.583446979522705,
+            "CU": 7.932444095611572,
+            "PC": 4.741067886352539,
+            "PQ": 7.874136447906494
+        },
+        "retrieved_audio_quality": {
+            "stable_audio_similarity": {
+                "CE": 7.609363555908203,
+                "CU": 7.858789920806885,
+                "PC": 6.202818393707275,
+                "PQ": 8.258035659790039
+            },
+            "clap": {
+                "CE": 7.023822784423828,
+                "CU": 7.601574420928955,
+                "PC": 4.387330055236816,
+                "PQ": 7.825835704803467
+            },
+            "muq_large": {
+                "CE": 7.472153186798096,
+                "CU": 7.592824459075928,
+                "PC": 6.326941013336182,
+                "PQ": 8.327324867248535
+            },
+            "music2latent": {
+                "CE": 7.426999568939209,
+                "CU": 7.629205226898193,
+                "PC": 3.3149921894073486,
+                "PQ": 7.361286163330078
+            }
+        },
+        "melody_accuracy": {
+            "stable_audio_similarity": 0.17453560371517027,
+            "clap": 0.17898606811145512,
+            "muq_large": 0.18063080495356038,
+            "music2latent": 0.22629643962848298
+        }
+    },
+    "Deep_MIR_hw2/target_music_list_60s/竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3": {
+        "method": [
+            "stable_audio_similarity",
+            "clap",
+            "muq_large",
+            "music2latent"
+        ],
+        "retrieved_audio": {
+            "stable_audio_similarity": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_10_Track10_wav.wav",
+            "clap": "Deep_MIR_hw2/reference_music_list_60s/漁舟唱晚 (笛).mp3",
+            "muq_large": "Deep_MIR_hw2/reference_music_list_60s/元若藍-愛X無限大-03.綠柚子.mp3",
+            "music2latent": "Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_05_R1_2004_01_ORIG_MID--AUDIO_05_R1_2004_03_Track03_wav.wav"
+        },
+        "metrics": {
+            "stable_audio_similarity": [
+                0.641937255859375,
+                0.3656724989414215,
+                0.5926088690757751,
+                0.7001953125
+            ],
+            "clap": [
+                0.4201301634311676,
+                0.7737874388694763,
+                0.7068434953689575,
+                0.6923828125
+            ],
+            "muq_large": [
+                0.29030439257621765,
+                0.7280762195587158,
+                0.7603732943534851,
+                0.14111328125
+            ],
+            "music2latent": [
+                0.49282875657081604,
+                0.3614515960216522,
+                0.6551162600517273,
+                0.76025390625
+            ]
+        },
+        "target_audio_quality": {
+            "CE": 7.6357421875,
+            "CU": 8.01097583770752,
+            "PC": 3.9623911380767822,
+            "PQ": 7.767988681793213
+        },
+        "retrieved_audio_quality": {
+            "stable_audio_similarity": {
+                "CE": 6.897317409515381,
+                "CU": 7.2555389404296875,
+                "PC": 3.345658302307129,
+                "PQ": 6.991068363189697
+            },
+            "clap": {
+                "CE": 7.070396423339844,
+                "CU": 7.815467834472656,
+                "PC": 3.5830585956573486,
+                "PQ": 7.951361179351807
+            },
+            "muq_large": {
+                "CE": 7.609363555908203,
+                "CU": 7.858789920806885,
+                "PC": 6.202818393707275,
+                "PQ": 8.258035659790039
+            },
+            "music2latent": {
+                "CE": 6.182985305786133,
+                "CU": 7.063884258270264,
+                "PC": 3.5592286586761475,
+                "PQ": 7.024720668792725
+            }
+        },
+        "melody_accuracy": {
+            "stable_audio_similarity": 0.30756578947368424,
+            "clap": 0.23490712074303405,
+            "muq_large": 0.17434210526315788,
+            "music2latent": 0.22300696594427244
+        }
+    }
+}

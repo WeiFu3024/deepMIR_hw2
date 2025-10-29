@@ -1,0 +1,37 @@
+# Prompt
+Describe this audio track as if you were a professional music producer.
+Include details about:
+The instruments or sound sources present.
+The musical genre or style.
+The tempo (approximate BPM if possible).
+The dynamic range and perceived loudness.
+The stereo arrangement or layering of sounds.
+The overall mood or feeling.
+Any production techniques you notice (reverb, compression, distortion, etc.).
+
+# 4_jazz_120_beat_3-4.wav
+This track features a minimalist, experimental sound with a focus on texture and atmosphere rather than traditional melody or harmony. The tempo is slow, around 60 BPM, and the dynamic range is relatively narrow, with a consistent volume level throughout. The stereo arrangement is sparse, with sounds panned to the left and right channels to create a sense of space. The overall mood is introspective and contemplative, with a hint of tension or unease. Production techniques such as reverb and delay are used to create a sense of depth and atmosphere.
+
+# 6_rock_102_beat_3-4.wav
+This track features a single, sustained sound with a consistent timbre and volume, suggesting a minimalist or ambient style. The tempo is slow, around 50-60 BPM, contributing to a calm and meditative atmosphere. The dynamic range is relatively narrow, with a steady volume throughout. The stereo arrangement is simple, with the sound centered in the middle of the stereo field. There are no noticeable production techniques, as the focus is on the raw, unprocessed sound.
+
+# 10_country_114_beat_4-4.wav
+This track features a minimalist, experimental sound with a focus on texture and atmosphere rather than traditional melody or harmony. The tempo is moderate, around 100-110 BPM, and the dynamic range is relatively narrow, with a consistent volume level throughout. The stereo arrangement is sparse, with sounds panned to the left and right channels to create a sense of space. The overall mood is introspective and contemplative, with a hint of tension or unease. Production techniques include subtle reverb and delay effects to create a sense of depth and atmosphere.
+
+# Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3
+This track features a solo flute performance, creating a serene and ethereal atmosphere. The genre can be classified as ambient or new age, characterized by its calming and meditative qualities. The tempo is moderate, around 90 BPM, providing a steady and soothing rhythm. The dynamic range is relatively narrow, with a consistent soft volume throughout, contributing to the tranquil mood. The stereo arrangement is simple, with the flute sound centered in the mix, allowing the listener to fully immerse in the delicate and airy timbre. Production techniques such as reverb and subtle equalization are used to enhance the natural resonance and warmth of the flute, creating a spacious and immersive listening experience.
+
+# Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3
+This track features a solo piano as the primary instrument, with a classical genre and a tempo of approximately 90 BPM. The dynamic range is relatively wide, with both soft and loud sections, and the stereo arrangement is balanced, with the piano sound centered in the mix. The overall mood is contemplative and introspective, with a sense of elegance and refinement. There are no noticeable production techniques, as the focus is on the natural sound of the piano.
+
+# Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3
+This track features a solo piano as the primary instrument, delivering a classical and soundtrack-inspired piece. The genre is a blend of classical and cinematic music, with a tempo of approximately 115 BPM. The dynamic range is relatively consistent, with a soft to medium volume level. The stereo arrangement is balanced, with the piano's sound well-distributed across the left and right channels. The overall mood is nostalgic and emotive, evoking a sense of longing and introspection. Production techniques such as reverb and subtle equalization are used to enhance the piano's natural sound and create a sense of space and depth.
+
+# 【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3
+This track features a solo piano as the primary instrument, with a classical and soundtrack genre influence. The tempo is around 130 BPM, and the dynamic range is relatively consistent, with a moderate volume level. The stereo arrangement is relatively simple, with the piano sound centered in the mix. The overall mood is contemplative and slightly melancholic, with a sense of movement and progression. There are no noticeable production techniques that stand out, but the piano sound is well-recorded and has a natural, organic quality.
+
+# 竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3
+This track features a solo flute performance, with no other instruments or sound sources present. The musical genre is Celtic, characterized by its traditional melodies and ornamentation. The tempo is slow, around 60 BPM, contributing to a relaxed and contemplative mood. The dynamic range is relatively narrow, with a consistent volume level throughout. The stereo arrangement is simple, with the flute sound centered in the mix. The overall mood is serene and peaceful, evoking a sense of tranquility and connection to nature. There are no noticeable production techniques in this clip, as the focus is on the natural sound of the flute.
+
+# 【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3
+This track features a blend of electronic and acoustic elements, including synthesized pads, subtle percussion, and possibly some sampled or live instruments. The genre is a fusion of ambient, downtempo, and experimental electronic music, characterized by its slow tempo and atmospheric soundscapes. The dynamic range is relatively narrow, with a consistent volume level throughout, contributing to the track's calming and immersive quality. The stereo arrangement is well-balanced, with sounds panned across the left and right channels to create a wide, enveloping soundstage. The overall mood is introspective and ethereal, with a sense of exploration and discovery. Production techniques such as reverb and delay are used to create a sense of space and depth, while subtle compression helps to maintain a consistent volume level.

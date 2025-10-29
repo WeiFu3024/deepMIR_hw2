@@ -1,0 +1,36 @@
+Target audio: Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/6_jazz-funk_116_fill_4-4.wav, Similarity: 0.9263
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/185_reggae_78_fill_4-4.wav, Similarity: 0.9248
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/30_latin-samba_116_fill_4-4.wav, Similarity: 0.9155
+Target audio: Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/185_reggae_78_fill_4-4.wav, Similarity: 0.9468
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/184_reggae_78_beat_4-4.wav, Similarity: 0.9331
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/6_jazz-funk_116_fill_4-4.wav, Similarity: 0.9302
+Target audio: Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/3_funk_80_beat_4-4.wav, Similarity: 0.9678
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/1_funk_80_beat_4-4.wav, Similarity: 0.9673
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/2_funk_80_beat_4-4.wav, Similarity: 0.9648
+Target audio: Deep_MIR_hw2/target_music_list_60s/Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/鄉歌.mp3, Similarity: 0.8223
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/幽蘭逢春.mp3, Similarity: 0.7808
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/漁舟唱晚 (笛).mp3, Similarity: 0.7764
+Target audio: Deep_MIR_hw2/target_music_list_60s/Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.wav, Similarity: 0.9561
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_03_Track03_wav--1.wav, Similarity: 0.9453
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_06_Track06_wav.wav, Similarity: 0.9429
+Target audio: Deep_MIR_hw2/target_music_list_60s/Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_08_Track08_wav.wav, Similarity: 0.9253
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_03_Track03_wav--1.wav, Similarity: 0.9155
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_02_Track02_wav.wav, Similarity: 0.8994
+Target audio: Deep_MIR_hw2/target_music_list_60s/【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_05_R1_2004_01_ORIG_MID--AUDIO_05_R1_2004_02_Track02_wav.wav, Similarity: 0.8203
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_01_Track01_wav.wav, Similarity: 0.8130
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_02_Track02_wav.wav, Similarity: 0.8086
+Target audio: Deep_MIR_hw2/target_music_list_60s/【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_05_Track05_wav.wav, Similarity: 0.8223
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_20_R2_2004_01_ORIG_MID--AUDIO_20_R1_2004_03_Track03_wav.wav, Similarity: 0.7998
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_19_R1_2004_01-02_ORIG_MID--AUDIO_19_R1_2004_03_Track03_wav.wav, Similarity: 0.7749
+Target audio: Deep_MIR_hw2/target_music_list_60s/竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_05_R1_2004_01_ORIG_MID--AUDIO_05_R1_2004_03_Track03_wav.wav, Similarity: 0.7603
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_08_Track08_wav.wav, Similarity: 0.7251
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_02_Track02_wav.wav, Similarity: 0.7241

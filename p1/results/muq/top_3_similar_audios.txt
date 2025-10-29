@@ -1,0 +1,36 @@
+Target audio: Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/28_latin-samba_116_beat_4-4.wav, Similarity: 0.7958
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/79_latin-reggaeton_90_beat_4-4.wav, Similarity: 0.7941
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/5_jazz-funk_116_beat_4-4.wav, Similarity: 0.7880
+Target audio: Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/77_jazz-mediumfast_180_beat_4-4.wav, Similarity: 0.8472
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/2_funk_80_beat_4-4.wav, Similarity: 0.8430
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/184_reggae_78_beat_4-4.wav, Similarity: 0.8367
+Target audio: Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/239_funk-purdieshuffle_130_beat_4-4.wav, Similarity: 0.9253
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/3_funk_80_beat_4-4.wav, Similarity: 0.9245
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/2_funk_80_beat_4-4.wav, Similarity: 0.9172
+Target audio: Deep_MIR_hw2/target_music_list_60s/Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/黃土情.mp3, Similarity: 0.8117
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/雲南山歌.mp3, Similarity: 0.8001
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/鄉歌.mp3, Similarity: 0.7882
+Target audio: Deep_MIR_hw2/target_music_list_60s/Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.wav, Similarity: 0.9023
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_04_Track04_wav.wav, Similarity: 0.8219
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_06_Track06_wav.wav, Similarity: 0.8143
+Target audio: Deep_MIR_hw2/target_music_list_60s/Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.wav, Similarity: 0.8136
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_04_Track04_wav.wav, Similarity: 0.8098
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_06_Track06_wav.wav, Similarity: 0.8011
+Target audio: Deep_MIR_hw2/target_music_list_60s/【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_19_R1_2004_01-02_ORIG_MID--AUDIO_19_R1_2004_01_Track01_wav.wav, Similarity: 0.7560
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_03_Track03_wav.wav, Similarity: 0.7539
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_04_Track04_wav.wav, Similarity: 0.7537
+Target audio: Deep_MIR_hw2/target_music_list_60s/【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/04 聽泉.mp3, Similarity: 0.7627
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/元若藍-愛X無限大-03.綠柚子.mp3, Similarity: 0.7624
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/雲南山歌.mp3, Similarity: 0.7139
+Target audio: Deep_MIR_hw2/target_music_list_60s/竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/元若藍-愛X無限大-03.綠柚子.mp3, Similarity: 0.7604
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_06_Track06_wav.wav, Similarity: 0.7497
+  Similar audio: Deep_MIR_hw2/reference_music_list_60s/愁空山  第3樂章  賴苡鈞演奏  陳志昇指揮（交響）.mp3, Similarity: 0.7390

@@ -1,0 +1,17 @@
+laion-clap==1.1.6
+music2latent
+numpy 
+scipy
+torch==2.5.1 
+torchaudio==2.5.1
+torchvision
+transformers==4.30.0
+diffusers
+librosa
+soundfile
+matplotlib
+stable-audio-tools
+muq
+tqdm
+audiobox_aesthetics
+statsmodels

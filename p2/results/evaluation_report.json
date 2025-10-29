@@ -1,0 +1,781 @@
+{
+    "MusicGen": {
+        "Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav": {
+            "conditioning_similarity": 0.22842252254486084,
+            "audio_similarity": 0.2461548149585724,
+            "muq_large_audio_similarity": 0.46870338916778564,
+            "music2latent_audio_similarity": 0.2958984375,
+            "stable_audio_similarity": -0.28038761019706726,
+            "generated_audio_quality": {
+                "CE": 6.95608377456665,
+                "CU": 7.6825056076049805,
+                "PC": 5.673757553100586,
+                "PQ": 7.855765342712402
+            },
+            "melody_accuracy": 0.1129182775629916
+        },
+        "Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav": {
+            "conditioning_similarity": 0.056589365005493164,
+            "audio_similarity": 0.1294073462486267,
+            "muq_large_audio_similarity": 0.5541926622390747,
+            "music2latent_audio_similarity": 0.243408203125,
+            "stable_audio_similarity": -0.28315621614456177,
+            "generated_audio_quality": {
+                "CE": 6.290614604949951,
+                "CU": 7.524980068206787,
+                "PC": 5.499953269958496,
+                "PQ": 7.516969203948975
+            },
+            "melody_accuracy": 0.13478202906279163
+        },
+        "Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav": {
+            "conditioning_similarity": 0.2573809027671814,
+            "audio_similarity": 0.36699315905570984,
+            "muq_large_audio_similarity": 0.6189690232276917,
+            "music2latent_audio_similarity": 0.40380859375,
+            "stable_audio_similarity": -0.18430952727794647,
+            "generated_audio_quality": {
+                "CE": 6.638209819793701,
+                "CU": 7.3894853591918945,
+                "PC": 5.547962188720703,
+                "PQ": 7.390218734741211
+            },
+            "melody_accuracy": 0.11171843754166111
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3": {
+            "conditioning_similarity": 0.37881922721862793,
+            "audio_similarity": 0.8373028635978699,
+            "muq_large_audio_similarity": 0.7608271837234497,
+            "music2latent_audio_similarity": 0.474609375,
+            "stable_audio_similarity": 0.24220436811447144,
+            "generated_audio_quality": {
+                "CE": 7.265437602996826,
+                "CU": 7.469142436981201,
+                "PC": 4.875919818878174,
+                "PQ": 7.097376823425293
+            },
+            "melody_accuracy": 0.08705505932542328
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3": {
+            "conditioning_similarity": 0.38381877541542053,
+            "audio_similarity": 0.31991201639175415,
+            "muq_large_audio_similarity": 0.6304645538330078,
+            "music2latent_audio_similarity": 0.322509765625,
+            "stable_audio_similarity": -0.057165659964084625,
+            "generated_audio_quality": {
+                "CE": 7.257513523101807,
+                "CU": 7.316707134246826,
+                "PC": 4.080476760864258,
+                "PQ": 6.599418640136719
+            },
+            "melody_accuracy": 0.12438341554459405
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3": {
+            "conditioning_similarity": 0.47975340485572815,
+            "audio_similarity": 0.47010695934295654,
+            "muq_large_audio_similarity": 0.6306750774383545,
+            "music2latent_audio_similarity": 0.2247314453125,
+            "stable_audio_similarity": -0.09284964203834534,
+            "generated_audio_quality": {
+                "CE": 7.219183444976807,
+                "CU": 7.596287727355957,
+                "PC": 3.8819730281829834,
+                "PQ": 7.20221471786499
+            },
+            "melody_accuracy": 0.11078522863618184
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3": {
+            "conditioning_similarity": 0.3129001259803772,
+            "audio_similarity": 0.48634007573127747,
+            "muq_large_audio_similarity": 0.6058091521263123,
+            "music2latent_audio_similarity": 0.278076171875,
+            "stable_audio_similarity": 0.014671944081783295,
+            "generated_audio_quality": {
+                "CE": 6.857213497161865,
+                "CU": 7.661174774169922,
+                "PC": 4.823583602905273,
+                "PQ": 7.149763107299805
+            },
+            "melody_accuracy": 0.11398480202639648
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3": {
+            "conditioning_similarity": 0.5615009665489197,
+            "audio_similarity": 0.49120742082595825,
+            "muq_large_audio_similarity": 0.5636652708053589,
+            "music2latent_audio_similarity": 0.1866455078125,
+            "stable_audio_similarity": 0.10025042295455933,
+            "generated_audio_quality": {
+                "CE": 7.24680757522583,
+                "CU": 7.684617042541504,
+                "PC": 4.776737213134766,
+                "PQ": 7.526304721832275
+            },
+            "melody_accuracy": 0.12704972670310624
+        },
+        "Deep_MIR_hw2/target_music_list_60s/竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3": {
+            "conditioning_similarity": 0.4506380558013916,
+            "audio_similarity": 0.8215370178222656,
+            "muq_large_audio_similarity": 0.7292097806930542,
+            "music2latent_audio_similarity": 0.1929931640625,
+            "stable_audio_similarity": 0.1782372146844864,
+            "generated_audio_quality": {
+                "CE": 7.584643363952637,
+                "CU": 8.067161560058594,
+                "PC": 5.201076507568359,
+                "PQ": 7.865938186645508
+            },
+            "melody_accuracy": 0.09292094387415012
+        }
+    },
+    "caption_similarity": {
+        "Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav": 0.5277318954467773,
+        "Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav": 0.4974260926246643,
+        "Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav": 0.5645959377288818,
+        "Deep_MIR_hw2/target_music_list_60s/Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3": 0.3914623260498047,
+        "Deep_MIR_hw2/target_music_list_60s/Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3": 0.5127934217453003,
+        "Deep_MIR_hw2/target_music_list_60s/Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3": 0.4355582296848297,
+        "Deep_MIR_hw2/target_music_list_60s/【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3": 0.5134296417236328,
+        "Deep_MIR_hw2/target_music_list_60s/【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3": 0.481326699256897,
+        "Deep_MIR_hw2/target_music_list_60s/竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3": 0.28249189257621765
+    },
+    "MusicGen_wo_cond": {
+        "Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav": {
+            "conditioning_similarity": 0.2627064883708954,
+            "audio_similarity": 0.3728961944580078,
+            "muq_large_audio_similarity": 0.5548348426818848,
+            "music2latent_audio_similarity": 0.35302734375,
+            "stable_audio_similarity": -0.10653789341449738,
+            "generated_audio_quality": {
+                "CE": 7.440951824188232,
+                "CU": 8.122700691223145,
+                "PC": 5.6798553466796875,
+                "PQ": 8.336506843566895
+            },
+            "melody_accuracy": 0.1531795760565258
+        },
+        "Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav": {
+            "conditioning_similarity": 0.11589357256889343,
+            "audio_similarity": 0.18450318276882172,
+            "muq_large_audio_similarity": 0.500471293926239,
+            "music2latent_audio_similarity": 0.354248046875,
+            "stable_audio_similarity": -0.04128411412239075,
+            "generated_audio_quality": {
+                "CE": 5.817513465881348,
+                "CU": 7.773123264312744,
+                "PC": 4.294373989105225,
+                "PQ": 8.015583992004395
+            },
+            "melody_accuracy": 0.1259832022397014
+        },
+        "Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav": {
+            "conditioning_similarity": 0.2761949300765991,
+            "audio_similarity": 0.36754387617111206,
+            "muq_large_audio_similarity": 0.5769715309143066,
+            "music2latent_audio_similarity": 0.447265625,
+            "stable_audio_similarity": -0.011628493666648865,
+            "generated_audio_quality": {
+                "CE": 6.462238788604736,
+                "CU": 7.659995079040527,
+                "PC": 5.164544105529785,
+                "PQ": 7.733560085296631
+            },
+            "melody_accuracy": 0.1259832022397014
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3": {
+            "conditioning_similarity": 0.3845638036727905,
+            "audio_similarity": 0.20895494520664215,
+            "muq_large_audio_similarity": 0.6420647501945496,
+            "music2latent_audio_similarity": 0.2410888671875,
+            "stable_audio_similarity": 0.02750278264284134,
+            "generated_audio_quality": {
+                "CE": 6.849448204040527,
+                "CU": 7.365133762359619,
+                "PC": 4.723356246948242,
+                "PQ": 7.167788028717041
+            },
+            "melody_accuracy": 0.05745900546593787
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3": {
+            "conditioning_similarity": 0.345592737197876,
+            "audio_similarity": 0.31441396474838257,
+            "muq_large_audio_similarity": 0.5059064626693726,
+            "music2latent_audio_similarity": 0.194580078125,
+            "stable_audio_similarity": -0.07724692672491074,
+            "generated_audio_quality": {
+                "CE": 5.763394832611084,
+                "CU": 6.105536460876465,
+                "PC": 3.865129232406616,
+                "PQ": 5.666582107543945
+            },
+            "melody_accuracy": 0.08252233035595254
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3": {
+            "conditioning_similarity": 0.07555990666151047,
+            "audio_similarity": -0.018426567316055298,
+            "muq_large_audio_similarity": 0.5191701650619507,
+            "music2latent_audio_similarity": 0.5439453125,
+            "stable_audio_similarity": -0.08452664315700531,
+            "generated_audio_quality": {
+                "CE": 4.685801029205322,
+                "CU": 6.196847438812256,
+                "PC": 2.932037830352783,
+                "PQ": 6.094816207885742
+            },
+            "melody_accuracy": 0.08905479269430742
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3": {
+            "conditioning_similarity": 0.501530647277832,
+            "audio_similarity": 0.5457063913345337,
+            "muq_large_audio_similarity": 0.4936937689781189,
+            "music2latent_audio_similarity": 0.09637451171875,
+            "stable_audio_similarity": -0.006228927057236433,
+            "generated_audio_quality": {
+                "CE": 5.991030693054199,
+                "CU": 7.744766712188721,
+                "PC": 3.5593485832214355,
+                "PQ": 7.465536117553711
+            },
+            "melody_accuracy": 0.08212238368217571
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3": {
+            "conditioning_similarity": 0.507509708404541,
+            "audio_similarity": 0.39400044083595276,
+            "muq_large_audio_similarity": 0.572568953037262,
+            "music2latent_audio_similarity": 0.2242431640625,
+            "stable_audio_similarity": 0.13303150236606598,
+            "generated_audio_quality": {
+                "CE": 6.0287322998046875,
+                "CU": 6.383266925811768,
+                "PC": 4.103559970855713,
+                "PQ": 6.062085151672363
+            },
+            "melody_accuracy": 0.1437141714438075
+        },
+        "Deep_MIR_hw2/target_music_list_60s/竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3": {
+            "conditioning_similarity": 0.4850786328315735,
+            "audio_similarity": 0.24026820063591003,
+            "muq_large_audio_similarity": 0.6402841210365295,
+            "music2latent_audio_similarity": 0.1602783203125,
+            "stable_audio_similarity": 0.10617949068546295,
+            "generated_audio_quality": {
+                "CE": 6.786357402801514,
+                "CU": 7.2629499435424805,
+                "PC": 4.908124923706055,
+                "PQ": 6.974476337432861
+            },
+            "melody_accuracy": 0.06305825889881349
+        }
+    },
+    "MuseControlLite": {
+        "Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav": {
+            "conditioning_similarity": 0.5413658618927002,
+            "audio_similarity": 0.8177729845046997,
+            "muq_large_audio_similarity": 0.8158365488052368,
+            "music2latent_audio_similarity": 0.87744140625,
+            "stable_audio_similarity": 0.5912132859230042,
+            "generated_audio_quality": {
+                "CE": 5.589152812957764,
+                "CU": 7.482669353485107,
+                "PC": 2.832005262374878,
+                "PQ": 7.268424034118652
+            },
+            "melody_accuracy": 0.18772122543634812
+        },
+        "Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav": {
+            "conditioning_similarity": 0.399726927280426,
+            "audio_similarity": 0.8217792510986328,
+            "muq_large_audio_similarity": 0.8765111565589905,
+            "music2latent_audio_similarity": 0.94775390625,
+            "stable_audio_similarity": 0.7073023319244385,
+            "generated_audio_quality": {
+                "CE": 6.145138740539551,
+                "CU": 7.732848644256592,
+                "PC": 4.07084321975708,
+                "PQ": 7.555349349975586
+            },
+            "melody_accuracy": 0.23690955693885024
+        },
+        "Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav": {
+            "conditioning_similarity": 0.5261002779006958,
+            "audio_similarity": 0.9200484752655029,
+            "muq_large_audio_similarity": 0.8747358322143555,
+            "music2latent_audio_similarity": 0.88916015625,
+            "stable_audio_similarity": 0.479572594165802,
+            "generated_audio_quality": {
+                "CE": 6.335545063018799,
+                "CU": 7.924444675445557,
+                "PC": 3.6344730854034424,
+                "PQ": 7.4925336837768555
+            },
+            "melody_accuracy": 0.16477480776272427
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3": {
+            "conditioning_similarity": 0.5082972049713135,
+            "audio_similarity": 0.6221340894699097,
+            "muq_large_audio_similarity": 0.8944828510284424,
+            "music2latent_audio_similarity": 0.9130859375,
+            "stable_audio_similarity": 0.8008213043212891,
+            "generated_audio_quality": {
+                "CE": 7.239630699157715,
+                "CU": 7.712416648864746,
+                "PC": 3.209120988845825,
+                "PQ": 7.24793004989624
+            },
+            "melody_accuracy": 0.3020871475649945
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3": {
+            "conditioning_similarity": 0.5248857140541077,
+            "audio_similarity": 0.6903775334358215,
+            "muq_large_audio_similarity": 0.8773847222328186,
+            "music2latent_audio_similarity": 0.91845703125,
+            "stable_audio_similarity": 0.8102990984916687,
+            "generated_audio_quality": {
+                "CE": 7.559103488922119,
+                "CU": 7.9811601638793945,
+                "PC": 2.662842273712158,
+                "PQ": 7.975437641143799
+            },
+            "melody_accuracy": 0.32576589771756376
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3": {
+            "conditioning_similarity": 0.505517840385437,
+            "audio_similarity": 0.7930229902267456,
+            "muq_large_audio_similarity": 0.8579174876213074,
+            "music2latent_audio_similarity": 0.962890625,
+            "stable_audio_similarity": 0.7795120477676392,
+            "generated_audio_quality": {
+                "CE": 7.680234909057617,
+                "CU": 8.05058479309082,
+                "PC": 3.2643420696258545,
+                "PQ": 8.092318534851074
+            },
+            "melody_accuracy": 0.24508726962040767
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3": {
+            "conditioning_similarity": 0.5730139017105103,
+            "audio_similarity": 0.7719615697860718,
+            "muq_large_audio_similarity": 0.8505998253822327,
+            "music2latent_audio_similarity": 0.86865234375,
+            "stable_audio_similarity": 0.8612028956413269,
+            "generated_audio_quality": {
+                "CE": 7.488846778869629,
+                "CU": 8.055256843566895,
+                "PC": 3.394660472869873,
+                "PQ": 8.033722877502441
+            },
+            "melody_accuracy": 0.28475527889661906
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3": {
+            "conditioning_similarity": 0.48106682300567627,
+            "audio_similarity": 0.6824629902839661,
+            "muq_large_audio_similarity": 0.7832557559013367,
+            "music2latent_audio_similarity": 0.84765625,
+            "stable_audio_similarity": 0.6769905686378479,
+            "generated_audio_quality": {
+                "CE": 7.6710615158081055,
+                "CU": 7.976536273956299,
+                "PC": 3.475907325744629,
+                "PQ": 7.851271152496338
+            },
+            "melody_accuracy": 0.2740144025387526
+        },
+        "Deep_MIR_hw2/target_music_list_60s/竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3": {
+            "conditioning_similarity": 0.46865200996398926,
+            "audio_similarity": 0.6028214693069458,
+            "muq_large_audio_similarity": 0.8867877125740051,
+            "music2latent_audio_similarity": 0.8974609375,
+            "stable_audio_similarity": 0.8039554357528687,
+            "generated_audio_quality": {
+                "CE": 7.567442417144775,
+                "CU": 8.129395484924316,
+                "PC": 3.587057113647461,
+                "PQ": 8.001346588134766
+            },
+            "melody_accuracy": 0.3393140485780544
+        }
+    },
+    "MuseControlLite_melody_only": {
+        "Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav": {
+            "conditioning_similarity": 0.5317059755325317,
+            "audio_similarity": 0.8524317741394043,
+            "muq_large_audio_similarity": 0.7608048915863037,
+            "music2latent_audio_similarity": 0.830078125,
+            "stable_audio_similarity": 0.4695820212364197,
+            "generated_audio_quality": {
+                "CE": 6.322931289672852,
+                "CU": 7.84982967376709,
+                "PC": 3.197531223297119,
+                "PQ": 7.520949840545654
+            },
+            "melody_accuracy": 0.18186256560478456
+        },
+        "Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav": {
+            "conditioning_similarity": 0.36870908737182617,
+            "audio_similarity": 0.839235246181488,
+            "muq_large_audio_similarity": 0.8023277521133423,
+            "music2latent_audio_similarity": 0.89306640625,
+            "stable_audio_similarity": 0.6163104772567749,
+            "generated_audio_quality": {
+                "CE": 6.385745048522949,
+                "CU": 7.911050319671631,
+                "PC": 3.806307077407837,
+                "PQ": 7.5224385261535645
+            },
+            "melody_accuracy": 0.24484315879409252
+        },
+        "Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav": {
+            "conditioning_similarity": 0.46403729915618896,
+            "audio_similarity": 0.8494378924369812,
+            "muq_large_audio_similarity": 0.8131422996520996,
+            "music2latent_audio_similarity": 0.85498046875,
+            "stable_audio_similarity": 0.45154866576194763,
+            "generated_audio_quality": {
+                "CE": 6.695987224578857,
+                "CU": 8.081871032714844,
+                "PC": 4.510717391967773,
+                "PQ": 7.556421279907227
+            },
+            "melody_accuracy": 0.16123520078115464
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3": {
+            "conditioning_similarity": 0.45546960830688477,
+            "audio_similarity": 0.6725162267684937,
+            "muq_large_audio_similarity": 0.8841215968132019,
+            "music2latent_audio_similarity": 0.9072265625,
+            "stable_audio_similarity": 0.7386030554771423,
+            "generated_audio_quality": {
+                "CE": 7.3705854415893555,
+                "CU": 7.743014812469482,
+                "PC": 3.112236261367798,
+                "PQ": 7.159035682678223
+            },
+            "melody_accuracy": 0.29500793360185523
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3": {
+            "conditioning_similarity": 0.5065997838973999,
+            "audio_similarity": 0.693260669708252,
+            "muq_large_audio_similarity": 0.8817644715309143,
+            "music2latent_audio_similarity": 0.90966796875,
+            "stable_audio_similarity": 0.8173425793647766,
+            "generated_audio_quality": {
+                "CE": 7.45324182510376,
+                "CU": 7.977402687072754,
+                "PC": 2.574769973754883,
+                "PQ": 7.846683979034424
+            },
+            "melody_accuracy": 0.32808495056755765
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3": {
+            "conditioning_similarity": 0.5256901383399963,
+            "audio_similarity": 0.68387770652771,
+            "muq_large_audio_similarity": 0.859917163848877,
+            "music2latent_audio_similarity": 0.9609375,
+            "stable_audio_similarity": 0.766937792301178,
+            "generated_audio_quality": {
+                "CE": 7.666689395904541,
+                "CU": 8.046277046203613,
+                "PC": 3.1807124614715576,
+                "PQ": 8.057662963867188
+            },
+            "melody_accuracy": 0.25167826193091664
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3": {
+            "conditioning_similarity": 0.49843332171440125,
+            "audio_similarity": 0.6195147037506104,
+            "muq_large_audio_similarity": 0.7986379265785217,
+            "music2latent_audio_similarity": 0.8076171875,
+            "stable_audio_similarity": 0.8483597040176392,
+            "generated_audio_quality": {
+                "CE": 7.417829513549805,
+                "CU": 8.122230529785156,
+                "PC": 3.9790613651275635,
+                "PQ": 8.123618125915527
+            },
+            "melody_accuracy": 0.23825216648358355
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3": {
+            "conditioning_similarity": 0.5260378122329712,
+            "audio_similarity": 0.5518444180488586,
+            "muq_large_audio_similarity": 0.776980996131897,
+            "music2latent_audio_similarity": 0.85546875,
+            "stable_audio_similarity": 0.7004073858261108,
+            "generated_audio_quality": {
+                "CE": 7.6758856773376465,
+                "CU": 7.980058670043945,
+                "PC": 3.3032066822052,
+                "PQ": 7.714724540710449
+            },
+            "melody_accuracy": 0.2726717929940193
+        },
+        "Deep_MIR_hw2/target_music_list_60s/竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3": {
+            "conditioning_similarity": 0.5282911062240601,
+            "audio_similarity": 0.6978091597557068,
+            "muq_large_audio_similarity": 0.8184661865234375,
+            "music2latent_audio_similarity": 0.91064453125,
+            "stable_audio_similarity": 0.8315088748931885,
+            "generated_audio_quality": {
+                "CE": 7.487565040588379,
+                "CU": 8.169417381286621,
+                "PC": 3.3876991271972656,
+                "PQ": 8.122671127319336
+            },
+            "melody_accuracy": 0.33125839130965457
+        }
+    },
+    "CocoMulla": {
+        "Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav": {
+            "conditioning_similarity": 0.4112464189529419,
+            "audio_similarity": 0.44823312759399414,
+            "muq_large_audio_similarity": 0.583946704864502,
+            "music2latent_audio_similarity": 0.33740234375,
+            "stable_audio_similarity": 0.08747658133506775,
+            "generated_audio_quality": {
+                "CE": 5.687832832336426,
+                "CU": 6.695745468139648,
+                "PC": 4.66105842590332,
+                "PQ": 6.097517967224121
+            },
+            "melody_accuracy": 0.08647707486941382
+        },
+        "Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav": {
+            "conditioning_similarity": 0.21389472484588623,
+            "audio_similarity": 0.3859339952468872,
+            "muq_large_audio_similarity": 0.44287368655204773,
+            "music2latent_audio_similarity": 0.6025390625,
+            "stable_audio_similarity": 0.05400911346077919,
+            "generated_audio_quality": {
+                "CE": 6.389734745025635,
+                "CU": 7.384529113769531,
+                "PC": 5.471401691436768,
+                "PQ": 7.112648963928223
+            },
+            "melody_accuracy": 0.1665699361578642
+        },
+        "Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav": {
+            "conditioning_similarity": 0.4200190305709839,
+            "audio_similarity": 0.4941056966781616,
+            "muq_large_audio_similarity": 0.6736561059951782,
+            "music2latent_audio_similarity": 0.71826171875,
+            "stable_audio_similarity": 0.1947615146636963,
+            "generated_audio_quality": {
+                "CE": 6.4959821701049805,
+                "CU": 7.699353218078613,
+                "PC": 5.0136871337890625,
+                "PQ": 7.109153747558594
+            },
+            "melody_accuracy": 0.1688914683691236
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3": {
+            "conditioning_similarity": 0.5396226644515991,
+            "audio_similarity": 0.488216757774353,
+            "muq_large_audio_similarity": 0.7041435241699219,
+            "music2latent_audio_similarity": 0.685546875,
+            "stable_audio_similarity": 0.524702787399292,
+            "generated_audio_quality": {
+                "CE": 6.709253311157227,
+                "CU": 6.811838626861572,
+                "PC": 5.547650337219238,
+                "PQ": 6.489133358001709
+            },
+            "melody_accuracy": 0.12217063261752757
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3": {
+            "conditioning_similarity": 0.5424326658248901,
+            "audio_similarity": 0.47801387310028076,
+            "muq_large_audio_similarity": 0.7310206890106201,
+            "music2latent_audio_similarity": 0.77099609375,
+            "stable_audio_similarity": 0.29117077589035034,
+            "generated_audio_quality": {
+                "CE": 7.305444717407227,
+                "CU": 7.69087028503418,
+                "PC": 3.8826234340667725,
+                "PQ": 6.804180145263672
+            },
+            "melody_accuracy": 0.1897852582704585
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3": {
+            "conditioning_similarity": 0.5362269878387451,
+            "audio_similarity": 0.5949313640594482,
+            "muq_large_audio_similarity": 0.6151307225227356,
+            "music2latent_audio_similarity": 0.6982421875,
+            "stable_audio_similarity": 0.2946906089782715,
+            "generated_audio_quality": {
+                "CE": 6.051952362060547,
+                "CU": 6.690845489501953,
+                "PC": 3.3869638442993164,
+                "PQ": 6.0499420166015625
+            },
+            "melody_accuracy": 0.17208357515960535
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3": {
+            "conditioning_similarity": 0.5509285926818848,
+            "audio_similarity": 0.6512959003448486,
+            "muq_large_audio_similarity": 0.5916773080825806,
+            "music2latent_audio_similarity": 0.482421875,
+            "stable_audio_similarity": 0.3901890814304352,
+            "generated_audio_quality": {
+                "CE": 7.326001167297363,
+                "CU": 7.696985244750977,
+                "PC": 5.45734977722168,
+                "PQ": 7.345285415649414
+            },
+            "melody_accuracy": 0.1604759141033082
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3": {
+            "conditioning_similarity": 0.4190768003463745,
+            "audio_similarity": 0.26417362689971924,
+            "muq_large_audio_similarity": 0.5717258453369141,
+            "music2latent_audio_similarity": 0.62109375,
+            "stable_audio_similarity": 0.4437048137187958,
+            "generated_audio_quality": {
+                "CE": 7.067958831787109,
+                "CU": 7.486512184143066,
+                "PC": 5.131232738494873,
+                "PQ": 7.135227203369141
+            },
+            "melody_accuracy": 0.1465467208357516
+        },
+        "Deep_MIR_hw2/target_music_list_60s/竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3": {
+            "conditioning_similarity": 0.41233018040657043,
+            "audio_similarity": 0.5464684963226318,
+            "muq_large_audio_similarity": 0.7324364185333252,
+            "music2latent_audio_similarity": 0.7685546875,
+            "stable_audio_similarity": 0.61468505859375,
+            "generated_audio_quality": {
+                "CE": 7.745889663696289,
+                "CU": 8.06985855102539,
+                "PC": 5.217662811279297,
+                "PQ": 8.083545684814453
+            },
+            "melody_accuracy": 0.2045850261172374
+        }
+    },
+    "CocoMUlla_chord": {
+        "Deep_MIR_hw2/target_music_list_60s/10_country_114_beat_4-4.wav": {
+            "conditioning_similarity": 0.28195130825042725,
+            "audio_similarity": 0.3339778184890747,
+            "muq_large_audio_similarity": 0.4706685543060303,
+            "music2latent_audio_similarity": 0.447509765625,
+            "stable_audio_similarity": -0.11600127816200256,
+            "generated_audio_quality": {
+                "CE": 6.133016109466553,
+                "CU": 7.733201026916504,
+                "PC": 5.776081562042236,
+                "PQ": 7.519040107727051
+            },
+            "melody_accuracy": 0.118398142774231
+        },
+        "Deep_MIR_hw2/target_music_list_60s/4_jazz_120_beat_3-4.wav": {
+            "conditioning_similarity": 0.1066579818725586,
+            "audio_similarity": 0.15621232986450195,
+            "muq_large_audio_similarity": 0.44849860668182373,
+            "music2latent_audio_similarity": 0.57763671875,
+            "stable_audio_similarity": 0.08994179219007492,
+            "generated_audio_quality": {
+                "CE": 3.508047580718994,
+                "CU": 6.665534973144531,
+                "PC": 3.5289268493652344,
+                "PQ": 7.01028299331665
+            },
+            "melody_accuracy": 0.0673244341265235
+        },
+        "Deep_MIR_hw2/target_music_list_60s/6_rock_102_beat_3-4.wav": {
+            "conditioning_similarity": 0.4070889949798584,
+            "audio_similarity": 0.6191315650939941,
+            "muq_large_audio_similarity": 0.5075076222419739,
+            "music2latent_audio_similarity": 0.5908203125,
+            "stable_audio_similarity": 0.11746391654014587,
+            "generated_audio_quality": {
+                "CE": 7.185595989227295,
+                "CU": 8.005311965942383,
+                "PC": 5.373741149902344,
+                "PQ": 7.62606143951416
+            },
+            "melody_accuracy": 0.10998258850841555
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Hedwig’s theme x dizi ｜from Harry Potter ｜竹笛也能施魔法！Bamboo flute_60s.mp3": {
+            "conditioning_similarity": 0.5781917572021484,
+            "audio_similarity": 0.5281795263290405,
+            "muq_large_audio_similarity": 0.6666601300239563,
+            "music2latent_audio_similarity": 0.68701171875,
+            "stable_audio_similarity": 0.4407699704170227,
+            "generated_audio_quality": {
+                "CE": 6.878567695617676,
+                "CU": 7.267627716064453,
+                "PC": 4.527831554412842,
+                "PQ": 6.479487419128418
+            },
+            "melody_accuracy": 0.0943122460824144
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Mussorgsky： Pictures at an Exhibition (Pletnev, Andsnes)_60s.mp3": {
+            "conditioning_similarity": 0.471399188041687,
+            "audio_similarity": 0.3745364844799042,
+            "muq_large_audio_similarity": 0.6650093197822571,
+            "music2latent_audio_similarity": 0.6435546875,
+            "stable_audio_similarity": 0.30316054821014404,
+            "generated_audio_quality": {
+                "CE": 6.623762130737305,
+                "CU": 6.956416606903076,
+                "PC": 4.217665672302246,
+                "PQ": 6.264968395233154
+            },
+            "melody_accuracy": 0.09808473592571097
+        },
+        "Deep_MIR_hw2/target_music_list_60s/Spirited Away OST「Always With Me ⧸ Itsumo Nando Demo」Ru's Piano Cover [Sheet Music]_60s.mp3": {
+            "conditioning_similarity": 0.4775492548942566,
+            "audio_similarity": 0.5301519632339478,
+            "muq_large_audio_similarity": 0.6211321353912354,
+            "music2latent_audio_similarity": 0.64794921875,
+            "stable_audio_similarity": 0.36003243923187256,
+            "generated_audio_quality": {
+                "CE": 7.431118011474609,
+                "CU": 7.528402805328369,
+                "PC": 3.3306021690368652,
+                "PQ": 7.147810935974121
+            },
+            "melody_accuracy": 0.14799767846778875
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【楽譜あり】IRIS OUT⧸米津玄師（ピアノソロ上級）劇場版『チェンソーマン レゼ篇』主題歌【ピアノアレンジ楽譜】.mp3": {
+            "conditioning_similarity": 0.2164490818977356,
+            "audio_similarity": 0.09189359098672867,
+            "muq_large_audio_similarity": 0.35572564601898193,
+            "music2latent_audio_similarity": -0.10296630859375,
+            "stable_audio_similarity": 0.1398221254348755,
+            "generated_audio_quality": {
+                "CE": 7.528318405151367,
+                "CU": 7.990134239196777,
+                "PC": 6.231990337371826,
+                "PQ": 7.96651029586792
+            },
+            "melody_accuracy": 0.1085316308763784
+        },
+        "Deep_MIR_hw2/target_music_list_60s/【菊花台-周杰倫（D調）】附伴奏⧸鋼琴伴奏(竹笛Bamboo flute、Roland Aerophone AE-10) 演奏：蘇俊琪(PSR-S970)audio-technica AT-2035_60s.mp3": {
+            "conditioning_similarity": 0.40657174587249756,
+            "audio_similarity": 0.24148473143577576,
+            "muq_large_audio_similarity": 0.572405219078064,
+            "music2latent_audio_similarity": 0.438232421875,
+            "stable_audio_similarity": 0.38535287976264954,
+            "generated_audio_quality": {
+                "CE": 6.859570503234863,
+                "CU": 7.648971080780029,
+                "PC": 4.952781677246094,
+                "PQ": 7.167064666748047
+            },
+            "melody_accuracy": 0.10591990713871155
+        },
+        "Deep_MIR_hw2/target_music_list_60s/竹笛｜这世界那么多人_cover 莫文蔚_60s.mp3": {
+            "conditioning_similarity": 0.5383377075195312,
+            "audio_similarity": 0.45342159271240234,
+            "muq_large_audio_similarity": 0.6843199729919434,
+            "music2latent_audio_similarity": 0.6943359375,
+            "stable_audio_similarity": 0.5105501413345337,
+            "generated_audio_quality": {
+                "CE": 6.9346513748168945,
+                "CU": 7.665677070617676,
+                "PC": 5.123730659484863,
+                "PQ": 7.446185111999512
+            },
+            "melody_accuracy": 0.1909460243760882
+        }
+    }
+}

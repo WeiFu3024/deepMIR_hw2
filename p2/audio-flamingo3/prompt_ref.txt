@@ -1,0 +1,279 @@
+# Prompt
+describe the audio in detail, what instruments included, and describe the style, the speed, the loudness, the arrangement, and the feeling
+
+# Deep_MIR_hw2/reference_music_list_60s/04 聽泉.mp3
+Gentle, mid-tempo Chinese pop ballad with a female vocalist singing in Mandarin. The arrangement features a delicate piano melody, soft acoustic guitar strumming, and a steady, unobtrusive drum beat. The mood is wistful and romantic, with a slow tempo and a quiet, intimate feel.
+
+# Deep_MIR_hw2/reference_music_list_60s/145_latin-brazilian-baiao_95_beat_4-4.wav
+A short, energetic drum solo featuring a funky, syncopated groove. The performance is entirely acoustic, driven by a tight kick, snappy snare, and shimmering hi-hats. The tempo is brisk, around 100 BPM, and the overall feel is upbeat and lively. The arrangement is sparse, focusing on the interplay between the kick, snare, and hi-hats, with no other instruments present. The sound is bright and clear, with a slight room ambience that adds to the live feel.
+
+# Deep_MIR_hw2/reference_music_list_60s/146_latin-brazilian-baiao_95_beat_4-4.wav
+A steady, mid-tempo hip-hop beat runs for the entire duration of the track. The rhythm section is anchored by a crisp kick drum, a bright snare, and a consistent hi-hat pattern. Occasional cymbal crashes and subtle tom fills add texture. The arrangement is sparse, with no melodic instruments or vocals, creating a clean, uncluttered soundscape. The overall feel is laid-back and rhythmic, suitable for background music or a relaxed listening experience.
+
+# Deep_MIR_hw2/reference_music_list_60s/147_latin-brazilian-baiao_95_fill_4-4.wav
+A short, energetic instrumental track featuring a driving drum beat and a simple, repeating bass line. The rhythm is steady and upbeat, with a tempo around 120 BPM. The drums provide a clear, punchy foundation, while the bass adds a subtle groove. The overall arrangement is sparse, focusing on the core rhythm section. The mood is lively and dynamic, creating a sense of forward momentum.
+
+# Deep_MIR_hw2/reference_music_list_60s/176_afrocuban_105_beat_4-4.wav
+A steady, mid-tempo drum beat in 4/4 time dominates the audio. The percussion consists of a kick drum, snare, hi-hat, and various cymbals. The rhythm is repetitive and driving, with a strong backbeat on the second and fourth beats of each measure. The overall sound is clean and dry, with no other instruments present. The tempo is moderate, around 100 BPM, and the volume is consistent throughout. The arrangement is simple, featuring only the drum kit, and the mood is energetic and rhythmic, suitable for background music or a drum solo.
+
+# Deep_MIR_hw2/reference_music_list_60s/177_afrocuban_105_fill_4-4.wav
+A short, energetic electronic drum loop plays in the audio. It features a fast, driving beat with a prominent kick drum, crisp snare hits, and bright hi-hat patterns. The tempo is brisk, around 160 BPM, and the overall mix is clear and punchy. The arrangement is simple, focusing on the rhythmic elements without any melodic or harmonic layers. The style is modern and percussive, creating a feeling of urgency and forward momentum.
+
+# Deep_MIR_hw2/reference_music_list_60s/178_afrocuban_105_fill_4-4.wav
+A short, energetic drum fill opens the track, followed by a steady, mid-tempo rock groove. The instrumentation is a standard rock band setup: driving kick drum, crisp snare, and bright cymbals. The tempo is moderate, around 100 BPM, giving the piece a relaxed yet engaging feel. The arrangement is simple, focusing on the rhythmic interplay between the drums and the bass, with no other instruments present. The overall sound is clean and punchy, with the drums sitting prominently in the mix. The mood is upbeat and positive, suitable for a casual listening experience or as a transitional element in a larger musical context.
+
+# Deep_MIR_hw2/reference_music_list_60s/184_reggae_78_beat_4-4.wav
+A steady, mid-tempo drum groove in 4/4 time dominates the track. The percussion is entirely acoustic, featuring a kick drum, snare, hi-hat, and various cymbals. The style is a laid-back, slightly funky rock beat, with a simple, repeating pattern that feels both relaxed and driving. The tempo hovers around 80 BPM, giving it a calm yet rhythmic pulse. The overall volume is moderate, allowing the individual drum hits to be clearly heard without being overpowering. The arrangement is sparse, focusing on the core drum kit without any additional layers or effects, creating an intimate and direct sound. The mood is mellow and unhurried, perfect for background listening or setting a relaxed atmosphere.
+
+# Deep_MIR_hw2/reference_music_list_60s/185_reggae_78_fill_4-4.wav
+A short, energetic drum solo opens the track. It features a fast-paced, driving rhythm with a prominent kick drum, crisp snare hits, and bright cymbal crashes. The tempo is brisk, creating a sense of urgency and excitement. The overall arrangement is sparse, focusing solely on the drums, which gives the piece a raw, unadorned feel. The performance is loud and dynamic, with the cymbals cutting through the mix and the snare providing a sharp, rhythmic pulse. The style is straightforward and percussive, emphasizing the raw power and speed of the drumming.
+
+# Deep_MIR_hw2/reference_music_list_60s/186_reggae_78_fill_4-4.wav
+A short, energetic drum solo featuring a driving rock beat. The piece is played at a brisk tempo, around 160 beats per minute, and is performed at a loud volume. The arrangement is simple, consisting solely of a single drum kit. The drummer uses a standard rock beat with a strong backbeat on the snare and a steady kick drum pattern. The cymbals are used sparingly, adding accents and fills. The overall feel is raw, powerful, and high-energy, evoking the feeling of a live rock performance.
+
+# Deep_MIR_hw2/reference_music_list_60s/1_funk_80_beat_4-4.wav
+A steady, mid-tempo drum beat in 4/4 time dominates the track. The percussion is entirely electronic, featuring a crisp kick, a bright snare, and a variety of hi-hat and cymbal patterns. The rhythm is repetitive and hypnotic, with no other instruments present. The overall feel is sparse, clean, and slightly tense, making it suitable for background music or as a simple loop.
+
+# Deep_MIR_hw2/reference_music_list_60s/202_rock-halftime_140_beat_4-4.wav
+A driving, mid-tempo rock drum solo featuring a steady 4/4 beat at approximately 140 bpm. The performance is entirely acoustic, with crisp snare hits, deep kick thumps, and bright cymbal crashes. The arrangement is sparse, focusing on the drummer’s intricate fills and rhythmic variations. The overall feel is energetic and raw, evoking a sense of urgency and power.
+
+# Deep_MIR_hw2/reference_music_list_60s/203_rock-halftime_140_fill_4-4.wav
+A short, energetic drum solo featuring a driving rock beat. The performance is entirely percussive, with a steady kick drum, crisp snare hits, and dynamic cymbal crashes. The tempo is brisk, creating a sense of urgency and forward momentum. The overall volume is loud, giving the piece a powerful and commanding presence. The arrangement is sparse, focusing solely on the drums, which allows each hit to be clearly heard and appreciated. The style is unmistakably rock, with a raw, unpolished feel that emphasizes the raw power of the performance. The mood is intense and focused, drawing the listener in with its relentless energy.
+
+# Deep_MIR_hw2/reference_music_list_60s/204_rock-halftime_140_fill_4-4.wav
+Upbeat, energetic rock drumming in a garage band style. The track features a driving 4/4 beat at a brisk tempo of approximately 160 BPM. The drummer employs a standard rock kit, including snare, kick, toms, and cymbals, delivering a tight, punchy performance. The arrangement is simple and direct, focusing on the core rhythm section without any additional layers or melodic elements. The overall feeling is raw, lively, and propulsive, capturing the essence of a live garage band session.
+
+# Deep_MIR_hw2/reference_music_list_60s/239_funk-purdieshuffle_130_beat_4-4.wav
+A steady, mid-tempo rock drum groove dominates the track, featuring a driving kick, crisp snare, and bright cymbals. The rhythm is tight and consistent, with occasional fills that add subtle variation. The overall sound is clean and well-balanced, with no other instruments present. The tempo is moderate, around 100 BPM, and the volume is loud enough to be energetic but not overpowering. The arrangement is simple, focusing on the drum pattern without any melodic or harmonic elements. The mood is upbeat and driving, suitable for background music or a rhythmic foundation.
+
+# Deep_MIR_hw2/reference_music_list_60s/240_funk-purdieshuffle_130_fill_4-4.wav
+A short, high-energy drum solo opens the track. It features a driving rock beat with a fast tempo and a loud, punchy sound. The arrangement is sparse, focusing solely on the drums, and the overall feeling is intense and energetic.
+
+# Deep_MIR_hw2/reference_music_list_60s/241_funk-purdieshuffle_130_fill_4-4.wav
+A short, energetic drum solo opens the track. It features a driving rock beat with a prominent kick drum, crisp snare hits, and dynamic cymbal crashes. The tempo is brisk, creating a sense of urgency and excitement. The overall arrangement is sparse, focusing solely on the drums, which gives the piece a raw and unadorned feel. The performance is loud and impactful, with each hit resonating clearly. The style is unmistakably rock, with a strong emphasis on rhythm and percussive attack. The solo concludes abruptly, leaving the listener with a feeling of anticipation and a desire for more.
+
+# Deep_MIR_hw2/reference_music_list_60s/28_latin-samba_116_beat_4-4.wav
+High-energy instrumental rock track driven by a relentless drum kit. The drummer employs a fast, intricate pattern with rapid-fire snare rolls, cymbal crashes and shimmering ride work. The tempo hovers around 110 BPM, propelling the piece forward with urgency. The mix is clear and punchy, allowing each cymbal and tom hit to cut through. The overall arrangement is sparse, focusing on the drummer’s technical prowess and rhythmic complexity. The mood is intense and exhilarating, perfect for a live performance or a high-octane scene.
+
+# Deep_MIR_hw2/reference_music_list_60s/29_latin-samba_116_fill_4-4.wav
+A short, energetic drum fill opens the track, followed by a driving rock beat that continues for the remainder of the clip. The rhythm section features a prominent snare, crisp hi-hat, and a steady kick drum, creating a classic rock groove. The tempo is upbeat, driving the music forward with a sense of urgency. The overall sound is loud and punchy, with the drums sitting prominently in the mix. The arrangement is simple, focusing on the core rhythm section without any additional layers or melodic elements. The feeling is raw and powerful, evoking the energy and intensity often found in classic rock performances.
+
+# Deep_MIR_hw2/reference_music_list_60s/2_funk_80_beat_4-4.wav
+A steady, mid-tempo drum groove in 4/4 time dominates the track. The rhythm section features a crisp kick drum, a bright snare, and a consistent hi-hat pattern. Occasional cymbal crashes and tom fills add texture. The overall feel is laid-back and rhythmic, suitable for background music or a relaxed setting.
+
+# Deep_MIR_hw2/reference_music_list_60s/30_latin-samba_116_fill_4-4.wav
+A short, energetic drum solo featuring a driving rock beat. The performance is fast-paced, played at a brisk tempo, and is loud and dynamic. The arrangement is simple, focusing on the kick, snare, and cymbals, with no other instruments present. The overall feeling is raw, powerful, and intense, characteristic of a live drum performance.
+
+# Deep_MIR_hw2/reference_music_list_60s/3_funk_80_beat_4-4.wav
+A steady, mid-tempo drum groove in 4/4 time dominates the track. The rhythm section features a crisp kick drum, a bright snare, and shimmering cymbals. The percussion is clean and dry, with no reverb or effects. The tempo hovers around 80 BPM, giving the piece a relaxed yet driving feel. The arrangement is sparse, focusing on the interplay between the kick, snare, and hi-hats, with occasional fills and accents. The overall mood is energetic and upbeat, suitable for background music or a laid-back listening experience.
+
+# Deep_MIR_hw2/reference_music_list_60s/4_jazz-funk_116_beat_4-4.wav
+A driving, mid-tempo rock drum solo dominates the entire track. The drummer employs a steady 4/4 beat at roughly 110 bpm, anchored by a deep kick drum, crisp snare, and shimmering cymbals. The arrangement is sparse, featuring only the drums and no other instruments or vocals. The performance is energetic and dynamic, with fills and accents that add excitement and variation. The overall feel is raw, powerful, and slightly aggressive, capturing the intensity of a live drum performance.
+
+# Deep_MIR_hw2/reference_music_list_60s/51_rock-shuffle_125_beat_4-4.wav
+A steady, mid-tempo rock drum beat dominates the entire track, featuring a prominent kick drum, crisp snare hits, and a consistent hi-hat pattern. The arrangement is sparse, with no other instruments present, allowing the drums to take center stage. The style is a clean, unadorned rock groove, played at a moderate tempo of approximately 120 beats per minute. The overall sound is loud and punchy, with a strong, driving rhythm that feels both energetic and grounded.
+
+# Deep_MIR_hw2/reference_music_list_60s/5_jazz-funk_116_beat_4-4.wav
+A driving rock drum solo dominates the entire track, played at a brisk 115 BPM in 4/4 time. The drummer employs a variety of techniques, including rapid-fire ride cymbal work, intricate tom fills, and powerful snare hits. The arrangement is sparse, with no other instruments present, allowing the drums to take center stage. The overall sound is loud, energetic, and intense, creating a feeling of raw power and excitement.
+
+# Deep_MIR_hw2/reference_music_list_60s/6_jazz-funk_116_fill_4-4.wav
+A short, energetic drum solo opens the track. It features a driving rock beat with a prominent kick drum, crisp snare hits, and bright cymbal crashes. The tempo is upbeat, around 160 BPM, and the overall sound is loud and punchy. The arrangement is simple, focusing on the drums with no other instruments present. The performance feels raw and dynamic, creating a sense of excitement and anticipation.
+
+# Deep_MIR_hw2/reference_music_list_60s/76_jazz-mediumfast_180_beat_4-4.wav
+A short, energetic drum solo featuring a driving rock beat. The drummer plays a steady 4/4 rhythm at a brisk tempo, around 160 BPM. The arrangement is sparse, focusing solely on the drums with no other instruments present. The performance is loud and dynamic, with sharp cymbal crashes and powerful snare hits. The overall feeling is intense and propulsive, suitable for building anticipation or adding excitement to a musical piece.
+
+# Deep_MIR_hw2/reference_music_list_60s/77_jazz-mediumfast_180_beat_4-4.wav
+A driving rock drum solo dominates the entire track, featuring a steady 4/4 time signature at a brisk 166.7 BPM. The performance is entirely instrumental, showcasing a tight, energetic groove with prominent kick, snare, and cymbal work. The sound is raw and unpolished, capturing the raw power of live drumming. The arrangement is sparse, focusing solely on the drums, and the overall feeling is one of relentless momentum and intensity.
+
+# Deep_MIR_hw2/reference_music_list_60s/78_jazz-fast_290_beat_4-4.wav
+A driving rock drum solo dominates the entire track, played at a brisk 142 BPM in 4/4 time. The drummer employs a powerful, energetic rock beat, featuring prominent kick, snare, and cymbal crashes. The arrangement is sparse, with no other instruments present, allowing the drums to take center stage. The overall sound is loud, dynamic, and intense, creating a feeling of raw power and excitement.
+
+# Deep_MIR_hw2/reference_music_list_60s/79_latin-reggaeton_90_beat_4-4.wav
+A steady, mid-tempo rock groove is driven by a tight drum kit. The kick drum thumps on the downbeats, the snare lands on the backbeats, and the hi-hat keeps a consistent eighth-note pulse. Occasional cymbal crashes and tom fills add accents. The arrangement is sparse, focusing on the rhythmic interplay between the kick, snare, and hi-hat. The overall feel is energetic and driving, suitable for background music or a simple rock band setup.
+
+# Deep_MIR_hw2/reference_music_list_60s/80_dance-breakbeat_170_beat_4-4.wav
+A steady, mid-tempo drum beat in 4/4 time dominates the track. The rhythm section features a crisp kick drum, a snappy snare, and a bright hi-hat that keeps a consistent pulse. Occasional cymbal crashes and tom fills add texture and variation. The overall feel is laid-back and groovy, suitable for background music or a relaxed setting. The arrangement is simple, with no other instruments present, allowing the drums to take center stage. The volume is moderate, and the tempo is around 85 BPM, creating a smooth, unhurried vibe.
+
+# Deep_MIR_hw2/reference_music_list_60s/81_dance-breakbeat_170_beat_4-4.wav
+A steady, mid-tempo drum beat in 4/4 time dominates the entire track. The kick drum hits on the downbeats, the snare on the backbeats, and the hi-hat keeps a constant eighth-note pulse. Occasional cymbal crashes and tom fills add texture. The arrangement is sparse, with no other instruments present. The tempo is moderate, around 90 BPM, and the overall volume is balanced. The rhythm is consistent and driving, creating a sense of forward momentum.
+
+# Deep_MIR_hw2/reference_music_list_60s/82_neworleans-funk_84_beat_4-4.wav
+A steady, mid-tempo rock drum beat dominates the entire track. The drummer uses a simple, driving pattern with a kick on the downbeats, a snare on the backbeats, and hi-hat cymbals that play eighth notes throughout. There are no other instruments present, making it a pure drum solo. The tempo is moderate, around 89 BPM, and the overall sound is clean and dry, with no reverb or other effects. The arrangement is sparse, focusing solely on the drum performance, and the mood is energetic and rhythmic, suitable for a rock or pop backing track.
+
+# Deep_MIR_hw2/reference_music_list_60s/83_neworleans-funk_84_fill_4-4.wav
+A steady, mid-tempo electronic drum loop dominates the audio. It features a simple kick-snare pattern with a crisp, bright snare and a deep, resonant kick. The hi-hat is played in a consistent 16th-note pattern, adding a driving pulse. The overall feel is clean and uncluttered, with no other instruments or vocals present. The tempo is moderate, around 100 BPM, and the volume is balanced, neither too loud nor too soft. The arrangement is minimalistic, focusing solely on the rhythmic foundation, which gives the piece a focused and slightly hypnotic quality.
+
+# Deep_MIR_hw2/reference_music_list_60s/84_neworleans-funk_84_fill_4-4.wav
+A steady, mid-tempo drum groove dominates the audio, featuring a prominent kick drum, crisp snare hits, and bright cymbal crashes. The rhythm is consistent and driving, creating a sense of forward momentum. The overall sound is clean and well-balanced, with no other instruments present. The tempo is moderate, around 120 beats per minute, and the volume is loud enough to be impactful but not overwhelming. The arrangement is simple, focusing on the core drum kit, and the feeling is energetic and rhythmic, suitable for a dynamic background track.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_05_Track05_wav.wav
+A solo piano performance of a classical piece in D major. The tempo is brisk, the dynamics are mostly soft with occasional crescendos, and the arrangement is sparse, allowing each note to resonate. The mood is elegant, refined, and slightly melancholic, evoking a sense of quiet contemplation.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.wav
+A solo piano performance of a classical piece in C minor. The tempo is slow and deliberate, creating a contemplative and melancholic mood. The dynamics are soft and intimate, with occasional crescendos that add emotional weight. The arrangement is sparse, allowing each note to resonate and contribute to the overall atmosphere. The piece unfolds with a sense of quiet drama, evoking a feeling of introspection and subtle tension.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_08_Track08_wav.wav
+A solo piano performance of a classical piece in F major. The tempo is brisk, the dynamics are mostly soft with occasional crescendos, and the arrangement is sparse, allowing each note to resonate. The mood is elegant and refined, with a sense of graceful movement and emotional depth.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_10_Track10_wav.wav
+A solo piano performance of a classical piece in C major. The tempo is brisk, the dynamics are mostly soft with occasional crescendos, and the arrangement is sparse, allowing each note to resonate. The mood is elegant and refined, with a sense of graceful movement and poised expression.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_05_R1_2004_01_ORIG_MID--AUDIO_05_R1_2004_02_Track02_wav.wav
+A full orchestra performs a dramatic and emotional classical piece. The arrangement features sweeping strings, powerful brass, and resonant woodwinds, creating a rich, layered texture. The tempo is moderately fast, driving the music forward with urgency. The dynamics vary from soft, introspective passages to loud, triumphant climaxes, enhancing the emotional depth. The overall feeling is one of grandeur and intensity, characteristic of Romantic-era symphonies.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_05_R1_2004_01_ORIG_MID--AUDIO_05_R1_2004_03_Track03_wav.wav
+A solo piano performance of a classical piece in C major. The tempo is brisk, the dynamics are mostly soft with occasional crescendos, and the arrangement is sparse, allowing each note to resonate. The mood is elegant and refined, with a sense of graceful movement and emotional depth.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_05_R1_2004_02-03_ORIG_MID--AUDIO_05_R1_2004_06_Track06_wav.wav
+A solo piano performance of a classical piece in C major. The tempo is brisk, the dynamics are mostly moderate with occasional crescendos, and the arrangement is sparse, allowing each note to resonate. The mood is elegant and refined, with a sense of graceful movement and poised expression.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_02_Track02_wav.wav
+A solo piano performance in a classical style, played at a slow tempo of approximately 60 beats per minute. The piece is in C minor and features a contemplative, melancholic mood. The pianist uses a soft touch, allowing the notes to resonate gently and create a spacious, intimate atmosphere. The arrangement is sparse, with no other instruments present, emphasizing the expressive nuances of the piano. The overall feeling is one of quiet introspection and emotional depth.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_04_Track04_wav.wav
+A solo piano performance of a classical piece in C minor, played at a brisk tempo of approximately 140 bpm. The piece is in 4/4 time and features a dynamic range from soft, introspective passages to louder, more dramatic sections. The arrangement is sparse, allowing the melody and harmony to unfold clearly. The overall feeling is one of melancholy and emotional depth, with moments of tension and release.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_06_Track06_wav.wav
+A solo piano performance in a classical style, played at a slow tempo of approximately 60 beats per minute. The piece is in F minor and features a contemplative, melancholic mood. The pianist uses a soft touch, allowing the notes to resonate gently and create a spacious, intimate atmosphere. The arrangement is sparse, with no other instruments present, emphasizing the expressive nuances of the piano. The overall feeling is one of quiet introspection and emotional depth.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_12_Track12_wav.wav
+A solo piano performance in a classical style, played at a slow tempo of approximately 60 beats per minute. The piece is in A major and features a gentle, flowing melody with rich harmonic progressions. The dynamics are soft and intimate, creating a contemplative and serene atmosphere. The arrangement is sparse, allowing each note to resonate clearly. The overall feeling is one of quiet introspection and emotional depth.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_03_Track03_wav--1.wav
+A solo piano performance of a classical piece in F major. The tempo is brisk, the dynamics are mostly soft with occasional crescendos, and the arrangement is sparse, allowing each note to resonate. The mood is elegant and refined, with a sense of graceful movement and emotional depth.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_07_Track07_wav.wav
+A solo piano performance in a classical style, played at a moderate tempo of approximately 130 bpm. The piece is in C minor and features a rich, expressive melody with dynamic contrasts and intricate fingerwork. The arrangement is sparse, allowing the piano to take center stage, and the overall feeling is contemplative and slightly melancholic, evoking a sense of introspection and emotional depth.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_08_Track08_wav.wav
+A slow, melancholic piano piece in A major unfolds over several minutes. The solo instrument plays a series of gentle, arpeggiated chords and flowing melodies that ebb and flow with a sense of quiet drama. The tempo is unhurried, around 50 bpm, lending the music a contemplative, almost mournful quality. The dynamics are soft and intimate, with no sudden shifts or dramatic crescendos. The arrangement is sparse, allowing each note to resonate and create a spacious, reflective atmosphere. The overall feeling is one of quiet introspection, underscored by a subtle, underlying tension that suggests a deeper emotional landscape.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_09_Track09_wav.wav
+A single grand piano dominates the soundscape, playing a rapid, intricate classical piece in C minor. The tempo is brisk, the dynamics are mostly soft with occasional swells, and the arrangement is sparse, allowing each note to ring clearly. The mood is intense and dramatic, with moments of tension and release.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_18_R1_2004_01-02_ORIG_MID--AUDIO_18_R1_2004_05_Track05_wav.wav
+A solo piano performance of a classical piece in G minor. The tempo is brisk, the dynamics are mostly soft with occasional crescendos, and the arrangement is sparse, allowing each note to resonate. The mood is melancholic and introspective, with a sense of quiet drama.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_18_R1_2004_04_ORIG_MID--AUDIO_18_R1_2004_07_Track07_wav.wav
+A full symphony orchestra performs a dramatic and intense classical piece. The arrangement features sweeping strings, powerful brass, and resonant woodwinds, creating a rich, layered texture. The tempo is moderately fast, driving the music forward with urgency. The dynamics are consistently loud, adding to the sense of grandeur and tension. The overall feeling is one of epic drama and emotional depth, characteristic of Romantic-era symphonies.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_19_R1_2004_01-02_ORIG_MID--AUDIO_19_R1_2004_01_Track01_wav.wav
+A solo piano performance of a classical piece in A major. The tempo is brisk, the dynamics are mostly moderate with occasional swells, and the arrangement is sparse, allowing each note to resonate clearly. The mood is elegant and refined, with a sense of graceful movement and poised expression.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_19_R1_2004_01-02_ORIG_MID--AUDIO_19_R1_2004_02_Track02_wav.wav
+A solo piano performance of a classical piece in F major. The tempo is slow and measured, the dynamics are soft and intimate, and the arrangement is sparse, allowing each note to resonate. The melody is lyrical and expressive, conveying a sense of nostalgia and quiet reflection.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_19_R1_2004_01-02_ORIG_MID--AUDIO_19_R1_2004_03_Track03_wav.wav
+A full orchestra performs a dramatic and emotional classical piece. The arrangement features sweeping strings, powerful brass, and resonant woodwinds, creating a rich, layered texture. The tempo is moderately fast, driving the music forward with urgency. The dynamics vary from soft, introspective passages to loud, triumphant crescendos, enhancing the emotional depth. The overall feeling is one of grandeur and intensity, characteristic of Romantic-era compositions.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_01_Track01_wav.wav
+A full orchestra performs a dramatic and intense classical piece. The arrangement features sweeping strings, powerful brass, and dynamic percussion. The tempo is brisk, the volume fluctuates from soft to loud, and the overall feeling is grand and emotionally charged.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_02_Track02_wav.wav
+A slow, melancholic piano piece in C minor plays throughout the entire track. The solo instrument is a grand piano whose keys resonate with a warm, resonant tone. The tempo is very slow, around 50 beats per minute, and the dynamics are soft and intimate, creating a sense of quiet introspection. The arrangement is sparse, with no other instruments present, allowing the piano to carry the entire emotional weight of the piece. The melody is simple yet poignant, weaving through minor and major chords that evoke a feeling of sadness and longing. The overall style is classical, with a focus on expressive phrasing and harmonic depth. The mood is deeply reflective and somber, inviting the listener into a private, emotional space.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_03_Track03_wav.wav
+A full orchestra performs a dramatic and intense classical piece. The arrangement features sweeping strings, powerful brass, and resonant woodwinds, creating a rich, layered texture. The tempo is brisk, driving the music forward with urgency. The dynamics are consistently loud, adding to the sense of grandeur and tension. The overall feeling is one of epic drama and emotional depth, characteristic of Romantic-era compositions.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_20_R2_2004_01_ORIG_MID--AUDIO_20_R1_2004_01_Track01_wav.wav
+A solo piano performance of a classical piece in C major. The tempo is slow and measured, the dynamics are soft and intimate, and the arrangement is sparse, allowing each note to resonate. The mood is contemplative and serene, with a gentle, flowing melody that evokes a sense of calm and introspection.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_20_R2_2004_01_ORIG_MID--AUDIO_20_R1_2004_02_Track02_wav.wav
+A solo piano performance of a classical piece in D major. The tempo is moderately fast, the dynamics are soft and intimate, and the arrangement is sparse, allowing each note to resonate clearly. The melody is lyrical and expressive, conveying a sense of quiet contemplation and gentle emotion.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_20_R2_2004_01_ORIG_MID--AUDIO_20_R1_2004_03_Track03_wav.wav
+A full classical orchestra performs a dramatic and sweeping piece in D major. The arrangement features rich strings, powerful brass, and resonant woodwinds, creating a grand and emotional soundscape. The tempo is moderately fast, driving the music forward with momentum. The dynamics ebb and flow, building to dramatic crescendos and then receding into softer passages, adding to the sense of drama and tension. The overall feeling is one of grandeur and intensity, characteristic of Romantic-era symphonic music.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_01_ORIG_MID--AUDIO_21_R1_2004_01_Track01_wav.wav
+A solo piano performance of a classical piece in D-flat major. The tempo is slow and deliberate, creating a contemplative and introspective mood. The dynamics are soft and gentle, with occasional subtle crescendos. The arrangement is sparse, allowing each note to resonate and contribute to the overall feeling of quiet reflection.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_02_ORIG_MID--AUDIO_21_R1_2004_02_Track02_wav.wav
+A solo piano performance of a classical piece in D minor. The tempo is slow and deliberate, creating a contemplative and melancholic mood. The dynamics are soft and intimate, with occasional crescendos adding emotional depth. The arrangement is sparse, allowing each note to resonate clearly. The piece unfolds with a sense of quiet drama, evoking a feeling of introspection and subtle tension.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_02_ORIG_MID--AUDIO_21_R1_2004_03_Track03_wav.wav
+A solo piano performance in a classical style, played at a slow tempo of approximately 60 beats per minute. The piece is in B-flat major and features a gentle, contemplative melody with rich harmonies and subtle dynamic shifts. The arrangement is sparse, allowing each note to resonate clearly, and the overall feeling is serene and introspective.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.wav
+A solo piano performance of a classical piece in F major. The tempo is moderate, around 100 BPM, and the dynamics are mostly soft and intimate, with occasional swells for emphasis. The arrangement is sparse, featuring only the piano, and the style is elegant and refined, evoking a sense of quiet contemplation and gentle melancholy.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_01_Track01_wav.wav
+A full orchestra performs a dramatic and intense classical piece. The arrangement features sweeping strings, powerful brass, and resonant woodwinds, creating a rich, layered texture. The tempo is brisk, driving the music forward with urgency. The dynamics are wide-ranging, moving from soft, introspective passages to explosive, thunderous climaxes. The overall feeling is one of grandeur and emotional depth, evoking a sense of epic drama and sweeping landscapes.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_02_Track02_wav.wav
+Gentle, slow-paced classical piano piece in Ab major with a tempo of 60 BPM. Soft, expressive melodies unfold over rich, sustained chords. The solo piano performance is intimate and contemplative, creating a serene and reflective atmosphere.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_03_Track03_wav.wav
+A solo piano performance of a classical piece in C minor. The tempo is brisk, the dynamics are mostly soft with occasional crescendos, and the arrangement is sparse, allowing each note to resonate. The mood is melancholic and introspective, with a sense of quiet drama.
+
+# Deep_MIR_hw2/reference_music_list_60s/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_04_Track04_wav.wav
+A solo piano performance of a classical piece in C minor. The tempo is brisk, the dynamics are mostly moderate with occasional swells, and the arrangement is sparse, allowing each note to resonate. The mood is dramatic and intense, with moments of melancholy and tension.
+
+# Deep_MIR_hw2/reference_music_list_60s/俞遜發 - Track 4.mp3
+A lively, traditional Greek folk dance tune in 4/4 time at 120 BPM. The arrangement features a driving acoustic guitar, a bright bouzouki, and a steady drum kit. The melody is carried by a spirited flute, while the bouzouki provides rhythmic chords and melodic fills. The guitar lays down a steady, upbeat strumming pattern. The overall sound is bright, energetic, and danceable, with a traditional folk feel that invites movement.
+
+# Deep_MIR_hw2/reference_music_list_60s/元若藍-愛X無限大-03.綠柚子.mp3
+A gentle, melancholic Mandarin pop ballad unfolds over a slow, steady 4/4 beat at roughly 60 bpm. A delicate flute melody floats above a soft piano accompaniment, creating a wistful atmosphere. A female vocalist sings with a clear, emotive tone, her voice carrying a sense of longing and sadness. The arrangement is sparse, allowing the melody and lyrics to take center stage. The overall feeling is tender and reflective, perfect for quiet contemplation.
+
+# Deep_MIR_hw2/reference_music_list_60s/天山笛聲.mp3
+A gentle, meditative soundscape unfolds with a slow tempo and a serene, almost ethereal quality. A lone flute carries a simple, repeating melody that floats above a soft, ambient pad. The piece is entirely instrumental, featuring no percussion or vocals. The arrangement is sparse, allowing the flute’s delicate notes to resonate clearly. The overall feeling is peaceful, calming, and almost hypnotic, inviting quiet reflection.
+
+# Deep_MIR_hw2/reference_music_list_60s/山樂I  繆儀琳、小巨人團演奏  陳志昇指揮.mp3
+A meditative, ambient soundscape unfolds over roughly two minutes. It opens with a low, sustained drone that swells and recedes, creating a sense of space and mystery. Around the 10-second mark, a high-pitched, almost ethereal flute-like melody enters, weaving in and out of the drone with a slow, deliberate pace. The piece is entirely instrumental, lacking any percussion or rhythm section. The overall volume is soft and consistent, contributing to a tranquil and introspective mood. The arrangement is sparse, allowing the drone and the flute to interact gently, creating a feeling of calm and contemplation.
+
+# Deep_MIR_hw2/reference_music_list_60s/山樂II  繆儀琳、小巨人團演奏  陳志昇指揮.mp3
+A full orchestra launches into a dramatic, high-energy classical piece. The strings, brass and percussion combine in a sweeping, cinematic style. The tempo is brisk, the volume is loud and the arrangement is dense, with sweeping crescendos and rapid, rhythmic passages. The overall feeling is grand, intense and suspenseful, evoking a sense of adventure and drama.
+
+# Deep_MIR_hw2/reference_music_list_60s/山樂III  繆儀琳、小巨人團演奏  陳志昇指揮.mp3
+A serene, meditative soundscape unfolds with a gentle, flowing melody carried by a solo flute. The piece is set in A major with a slow tempo of approximately 70 BPM, creating a tranquil and introspective atmosphere. The arrangement is sparse, featuring only the flute and a subtle, ambient pad that provides a soft harmonic backdrop. The overall feeling is peaceful and calming, evoking a sense of stillness and contemplation.
+
+# Deep_MIR_hw2/reference_music_list_60s/山樂IV  繆儀琳、小巨人團演奏  陳志昇指揮.mp3
+A tense, cinematic soundscape unfolds over roughly 90 seconds. It opens with a low, rumbling drone that swells into a menacing, metallic growl. A single, sharp whistle pierces the air, followed by a sudden, explosive blast that echoes like a cannon. The music then shifts to a driving, rhythmic pulse—like marching drums and metallic percussion—punctuated by a sharp, high-pitched whistle. The tempo is brisk, the volume fluctuates between hushed suspense and explosive crescendos, and the arrangement is sparse yet powerful, building tension and anticipation. The overall feeling is dark, urgent, and suspenseful, evoking a sense of impending action or danger.
+
+# Deep_MIR_hw2/reference_music_list_60s/幽蘭逢春.mp3
+A lone bamboo flute carries a gentle, meditative melody that drifts over a quiet, spacious soundscape. The piece is entirely instrumental, featuring only the resonant tones of the bamboo flute. The style is ambient and new age, creating a serene and introspective mood. The tempo is slow and unhurried, allowing the listener to sink into the music’s tranquil flow. The volume is soft and consistent, never overpowering the delicate melody. The arrangement is sparse, with no other instruments or percussion, emphasizing the purity of the flute’s sound. The overall feeling is one of calm and peaceful reflection, perfect for quiet contemplation or relaxation.
+
+# Deep_MIR_hw2/reference_music_list_60s/愁空山  第1樂章  賴苡鈞演奏  陳志昇指揮（交響）.mp3
+A slow, meditative classical piece unfolds in a spacious, reverberant hall. A single flute carries the melody, weaving through a series of gentle, sustained chords played by a distant string section. The tempo is unhurried, around 58 bpm, and the overall volume is soft and intimate. The arrangement is sparse, allowing the flute’s delicate phrasing to float above the subtle harmonic bed. The mood is serene and contemplative, evoking a sense of quiet introspection and timeless beauty.
+
+# Deep_MIR_hw2/reference_music_list_60s/愁空山  第2樂章  賴苡鈞演奏  陳志昇指揮（交響）.mp3
+A full orchestra launches into a dramatic, high-energy piece. The strings, brass, and percussion combine to create a grand, cinematic soundscape. The tempo is brisk, the dynamics are powerful, and the arrangement is layered and sweeping. The overall feeling is one of excitement and adventure, perfect for a fantasy film score.
+
+# Deep_MIR_hw2/reference_music_list_60s/愁空山  第3樂章  賴苡鈞演奏  陳志昇指揮（交響）.mp3
+A full symphonic orchestra plays a dramatic, cinematic piece in C minor at a moderate tempo. Rich strings, powerful brass, and resonant percussion create a tense, suspenseful atmosphere. The arrangement is layered and dynamic, building from quiet, brooding passages to grand, sweeping crescendos.
+
+# Deep_MIR_hw2/reference_music_list_60s/收割.mp3
+A fast-paced, energetic instrumental piece in C major with a driving 4/4 rhythm at approximately 176 bpm. The arrangement features a prominent, agile flute melody that soars above a rich, layered orchestral backdrop. The music is bright, lively, and exuberant, evoking a sense of joy and celebration.
+
+# Deep_MIR_hw2/reference_music_list_60s/旋舞女（竹笛：侯廣宇）.mp3
+A tense, cinematic orchestral score unfolds with a driving, rhythmic pulse. It opens with a sharp, percussive flourish that quickly settles into a steady, march-like tempo. A full orchestra of strings, brass, and percussion builds in intensity, creating a dark, foreboding atmosphere. The arrangement is sparse yet powerful, with sustained chords and dramatic accents that heighten the suspense. The piece maintains a consistent, urgent momentum throughout, culminating in a sudden, explosive climax before fading into silence.
+
+# Deep_MIR_hw2/reference_music_list_60s/歡騰的延河.mp3
+A delicate, high-pitched flute melody floats above a sparse, ambient soundscape. The piece is entirely instrumental, featuring only the flute and a subtle, unobtrusive background texture. The tempo is brisk, around 158 bpm, lending a gentle forward momentum. The overall volume is soft and intimate, creating a sense of quiet contemplation. The arrangement is minimalistic, with the flute carrying the main theme and the background providing gentle harmonic support. The mood is serene and introspective, evoking a sense of peaceful solitude.
+
+# Deep_MIR_hw2/reference_music_list_60s/漁舟唱晚 (笛).mp3
+A delicate, meditative soundscape unfolds over several minutes. A single, high-pitched bamboo flute carries a gentle, flowing melody that drifts in and out of the mix. The piece is entirely instrumental, with no percussion or other instruments. The tempo is slow and unhurried, creating a sense of calm and introspection. The volume is consistently low and intimate, allowing the listener to focus on the subtle nuances of the flute’s tone. The arrangement is sparse and minimalistic, featuring only the flute and occasional soft ambient pads that fade in and out, enhancing the tranquil atmosphere. The overall feeling is one of quiet contemplation and peacefulness, inviting the listener to relax and reflect.
+
+# Deep_MIR_hw2/reference_music_list_60s/燕子.mp3
+A gentle, meditative instrumental piece unfolds over several minutes. A serene flute melody floats above a soft, sustained pad of synth pads, creating a spacious and tranquil soundscape. The tempo is slow and unhurried, allowing the listener to sink into the music’s calming embrace. The overall volume is low and consistent, contributing to the peaceful atmosphere. The arrangement is sparse, with no percussion or other instruments, emphasizing the delicate interplay between the flute and the ambient background. The mood is one of quiet reflection and serenity, perfect for relaxation or meditation.
+
+# Deep_MIR_hw2/reference_music_list_60s/蒼  吳雅慧演奏  陳志昇指揮.mp3
+A slow, melancholic orchestral piece in G minor unfolds over roughly two minutes. It opens with a lone, mournful violin that floats above a hushed, sustained string pad. The violin weaves a simple, haunting melody that rises and falls, occasionally joined by a distant, resonant cello. The tempo is slow, around 58 bpm, lending the music a reflective, almost mournful quality. The dynamics are consistently soft, creating an intimate and introspective atmosphere. There are no drums or percussion; the arrangement relies solely on strings and a single violin, giving the piece a sparse, chamber-music feel. The overall mood is somber and poignant, evoking a sense of quiet sadness and longing.
+
+# Deep_MIR_hw2/reference_music_list_60s/蔭中鳥.mp3
+A fast-paced, high-energy orchestral piece in D minor with a driving 4/4 rhythm at 176 bpm. The arrangement features a prominent, soaring flute melody that weaves through a rich tapestry of strings, brass and percussion. The music is loud, dynamic and dramatic, with a sense of urgency and tension that builds throughout.
+
+# Deep_MIR_hw2/reference_music_list_60s/鄉歌.mp3
+A serene, meditative soundscape unfolds over several minutes. A lone bamboo flute carries the melody, its breathy tone weaving through gentle, slow-moving harmonies. The piece is entirely instrumental, with no percussion or other instruments. The tempo is unhurried, creating a tranquil and introspective mood. The volume is soft and consistent, allowing the delicate nuances of the flute to shine. The arrangement is sparse, focusing on the solo instrument and its expressive phrasing. The overall feeling is one of calm, peaceful reflection, perfect for quiet contemplation or meditation.
+
+# Deep_MIR_hw2/reference_music_list_60s/陽光照耀著帕米爾.mp3
+A delicate, high-pitched flute melody floats above a gentle, sustained string pad. The piece is in C# minor and moves at a relaxed 89 BPM. The arrangement is sparse, with the flute carrying the main tune and the strings providing a soft harmonic bed. The overall mood is serene and contemplative, evoking a sense of quiet introspection.
+
+# Deep_MIR_hw2/reference_music_list_60s/陽明春曉  巫致廷演奏  陳志昇指揮.mp3
+A lively classical piece in B minor unfolds with a brisk tempo of approximately 136 BPM. It features a prominent flute melody that dances over a rich orchestral backdrop of strings and woodwinds. The arrangement is dynamic, with the flute taking the lead while the strings provide harmonic support and rhythmic drive. The overall feeling is elegant and spirited, evoking a sense of grandeur and movement.
+
+# Deep_MIR_hw2/reference_music_list_60s/雲南山歌.mp3
+A slow, melancholic orchestral piece in A major unfolds over several minutes. It opens with a delicate solo violin that carries a mournful melody, soon joined by a full string section and a gentle piano accompaniment. The tempo is slow, around 58 bpm, and the volume is soft and intimate. The arrangement is sparse, allowing each note to resonate, and the overall feeling is one of deep sadness and longing.
+
+# Deep_MIR_hw2/reference_music_list_60s/黃土情.mp3
+A delicate, high-pitched flute melody floats above a sparse, ambient soundscape. The piece is entirely instrumental, featuring only the flute and a subtle, almost ethereal background texture. The tempo is slow and unhurried, creating a meditative and introspective mood. The dynamics are consistently soft, lending the music a gentle, almost whispering quality. The arrangement is minimalistic, with the flute carrying the main melody and the background providing a gentle harmonic bed. The overall feeling is serene and contemplative, inviting the listener into a quiet, reflective space.
+
